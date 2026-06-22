@@ -1,0 +1,139 @@
+.leaderbrd-ani-wrapper {
+    position: relative;
+    width: 100vw;
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+}
+
+.lead-ani-sec {
+    width: 100vw;
+    max-width: 450px;
+    animation: fadeout 4s;
+    opacity: 1;
+    padding-top: 100%;
+    position: relative;
+    @keyframes fadeout {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+    }
+}
+.circular-sec{
+    text-align: center;
+    border-radius: 100%;
+    border: 2px dashed var(--primary-color);
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    bottom: 60px;
+    right: 60px;
+    img.center-img{ 
+        position: absolute;
+        top: 50%;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        transform: translateY(-50%);
+        height: 150px;
+        width: 150px;
+    }
+    .feature-box{
+        border-radius: 6px;
+        background-color: $white;
+        box-shadow: 0 0 14px 0 rgba(0,0,0,0.1);
+        height: 42px;
+        width: 160px;
+        position: absolute;
+        .inn-box{
+            position: relative;
+            padding: 11px 5px;
+        }
+        p{
+            margin-bottom: 0;
+            text-align: left;
+            font-size: $font-size-small - 1;
+            line-height: 1;
+        }
+        img{
+            height: 26px;
+            width: auto;
+            position: absolute;
+            &.feature-img{
+                top: 50%;
+                transform: translateY(-50%);
+                right: 2px;
+            }
+            &.circle-bg{
+                top: -14px;
+                left: -14px;
+                height: 46px;
+                width: 46px;
+            }
+        }
+        &.fb1{
+            left: 0;
+            top: 15px;
+            animation: slideBox 6s ease infinite;
+            p{
+                color: #AD0000;
+            }
+            @media (max-width: 550px){
+                top: 45px;
+                left: -30px;
+            }
+        }
+        &.fb2{
+            top: -8px;
+            right: -28px;
+            animation: slideBox 6s ease infinite;
+            animation-delay: -1s;
+            p{
+                color: #478B00;
+            }
+        }
+        &.fb3{
+            left: -29px;
+            bottom: 45px;
+            animation: slideBox 6s ease infinite;
+            animation-delay: -2s;
+            p{
+                color: #0174CB;
+            }
+            @media (max-width: 550px){
+                bottom: 45px;
+            }
+        }
+        &.fb4{
+            right: -29px;
+            bottom: -5px;
+            animation: slideBox 6s ease infinite;
+            animation-delay: -3s;
+            p{
+                color: #A77B01;
+            }
+        }
+    }
+    @keyframes slideBox{
+        0%{
+            transform:translateX(-5%) rotate(0deg)
+        }
+        50%{
+            transform:translateX(5%) rotate(.01deg)
+        }
+        to{
+            transform:translateX(-5%) rotate(0deg)
+        }
+    }     
+}
+
+.nda-text{
+    text-align: center;
+    margin-top: 0;
+    font-size: $font-size-small;
+    font-weight: 500;
+    color: $primary_text_color;
+    padding: 10px 30% 0;
+    @media (max-width: 550px){
+        padding: 10px 20% 0;
+    }
+}

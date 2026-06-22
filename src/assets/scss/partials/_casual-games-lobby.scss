@@ -1,0 +1,67 @@
+.casual-game-container {
+    padding: 20px;
+    .casual-card-row{
+        display: flex;
+        flex-wrap: wrap;
+        grid-gap: 15px;
+        gap: 15px;
+    }    
+    .casual-card {
+        background: #fff;
+        border-radius: 15px;
+        width: calc(50% - 7.5px);
+        margin-bottom: 0;
+        text-align: center;
+        cursor: pointer;
+        min-height: 230px;  
+        .c-image{
+            min-height: 160px;
+            max-height: 247px;
+            overflow: hidden;
+            @include media-breakpoint-down(sm) {
+                max-height: 160px;  
+            }
+            .img-fluid{
+                border-radius: 15px 15px 0 0; 
+                width: 100%;
+            }
+        }      
+    }
+    .casual-content{
+        padding: 15px 10px;
+        .c-game-name{
+            font-size: $font-size-medium;
+            color: $gray-900;
+            font-weight: 800;
+            text-transform: uppercase;            
+        }
+        .c-game-desc{
+            color: $light_color_gray;
+            font-size: $font-size-h6;
+        }
+    }    
+}
+.cs-web-container {
+    padding-bottom: 0 !important;
+    max-width: 100% !important;
+    .app-header-style {
+        margin-bottom: 0;
+    }
+}
+.cs-iframe-wrap {
+    height: 100vh;
+    padding-top: 0;
+}
+.cs-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    margin: 0;
+    padding: 0;
+    background: url("../img/spiner.svg") no-repeat center;
+    background-size: 30px;
+}
+
+.disable-bounce-scroll {
+    scroll-behavior: auto;
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="180.34px" height="21.53px" viewBox="0 0 180.34 21.53" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Path</title>
+    <defs>
+        <linearGradient x1="-0.000181444297%" y1="50%" x2="99.9997581%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#C8992E" offset="0%"></stop>
+            <stop stop-color="#B57E10" offset="15.07%"></stop>
+            <stop stop-color="#F9DF7B" offset="42.98%"></stop>
+            <stop stop-color="#FFF3A6" offset="59.09%"></stop>
+            <stop stop-color="#F9DF7B" offset="72.64%"></stop>
+            <stop stop-color="#B57E10" offset="92.57%"></stop>
+            <stop stop-color="#B98416" offset="93.69%"></stop>
+            <stop stop-color="#CDA035" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="2-CricjamSH" transform="translate(-200.000000, -350.300000)" fill="url(#linearGradient-1)" fill-rule="nonzero">
+            <polygon id="Path" points="380.25 360.86 375.76 350.6 375.63 350.3 200 350.3 200 350.8 375.3 350.8 379.79 361.06 375.3 371.33 200 371.33 200 371.83 375.63 371.83 375.76 371.53 380.25 361.26 380.34 361.06"></polygon>
+        </g>
+    </g>
+</svg>

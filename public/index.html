@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="preconnect" href="%REACT_APP_S3_URL%">
+  <link rel="preconnect" href="%REACT_APP_NODE_URL%:4000">
+  <meta name="viewport"
+    content="width=device-width,height=device-height, initial-scale=1,maximum-scale=1.0, user-scalable=0, shrink-to-fit=no">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="theme-color" content="#5853C3">
+
+  <!-- Sitemap -->
+  <!-- FACEBOOK GRAPH META DATA -->
+  <meta http-equiv="Cache-Control" content="no-store" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+
+  <!-- HTML Meta Tags -->
+  <title>%REACT_APP_NAME%</title>
+  <meta name="description" content="%REACT_APP_META_DESCRIPTION%" />
+  <meta name="keyword" content="%REACT_APP_KEYWORD%" />
+
+  <!-- Google / Search Engine Tags -->
+  <meta itemprop="name" content="%REACT_APP_META_TITLE%" />
+  <meta itemprop="description" content="%REACT_APP_META_DESCRIPTION%" />
+  <meta itemprop="image" content="/og-image.jpg" />
+
+  <!-- Facebook Meta Tags -->
+  <meta property="og:url" content="%REACT_APP_BASE_URL%" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="%REACT_APP_META_TITLE%" />
+  <meta property="og:description" content="%REACT_APP_META_DESCRIPTION%" />
+  <meta property="og:image" content="/og-image.jpg" />
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="%REACT_APP_META_TITLE%" />
+  <meta name="twitter:description" content="%REACT_APP_META_DESCRIPTION%" />
+  <meta name="twitter:image" content="/og-image.jpg" />
+
+  <script type="text/javascript">
+    var SITE_URL = '%REACT_APP_BASE_URL';
+  </script>
+
+  <!-- Google site verification -->
+  <% if (process.env.REACT_APP_GOOGLE_SITE_VERIFICATION && process.env.REACT_APP_GOOGLE_SITE_VERIFICATION !='' ) { %>
+    <meta name="google-site-verification" content="%REACT_APP_GOOGLE_SITE_VERIFICATION%" />
+  <% } %>
+  
+  <!-- Facebook site verification -->
+  <% if (process.env.REACT_APP_FACEBOOK_SITE_VERIFICATION && process.env.REACT_APP_FACEBOOK_SITE_VERIFICATION !='' ) { %>
+    <meta name="google-site-verification" content="%REACT_APP_FACEBOOK_SITE_VERIFICATION%" />
+  <% } %>
+
+  <!-- iOS App native toaster -->
+  <% if (process.env.REACT_APP_APPLE_APP_ID && process.env.REACT_APP_APPLE_APP_ID !='' ) { %>
+    <meta content="app-id=%REACT_APP_APPLE_APP_ID%" name="apple-itunes-app" />
+  <% } %>
+
+  <!-- Using the latest SDK version -->
+  <% if (process.env.REACT_APP_SINGULAR_ENABLE && process.env.REACT_APP_SINGULAR_ENABLE !='0' ) { %>
+    <script src="https://web-sdk-cdn.singular.net/singular-sdk/latest/singular-sdk.js"></script>
+    <script>
+      function initSingular(apiKey_, secretKey_, productId_) {
+        const config = new SingularConfig(apiKey_, secretKey_, productId_);
+        singularSdk.init(config);
+      }
+      function SingularEvent(type, data) {
+        singularSdk.event(type, data);
+      }
+      function SingularLogin(user_id) {
+        singularSdk.login(user_id);
+      }
+    </script>
+  <% } %>
+  <style>
+    .splash-cover {
+      background: #000;
+      background: var(--primary-color);
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 1;
+      z-index: 9999;
+      transition: opacity 1s ease-out;
+    }
+  
+    .splash-cover.hide-splash {
+      animation: splash-fade-out 2s forwards;
+      pointer-events: none;
+    }
+  
+    .splash-cover.hide-splash #icon {
+      animation: splash-zoom-in 1s forwards;
+      animation-delay: 1s;
+    }
+  
+    .splash-cover #icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100px;
+      fill: white;
+      transition: width 1s ease;
+    }
+  
+    @keyframes splash-zoom-in {
+      50% {
+        width: 100px;
+      }
+      60% {
+        width: calc(100px * 0.3);
+      }
+      100% {
+        width: 250%;
+      }
+    }
+  
+    @keyframes splash-fade-out {
+      0%,
+      85% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- <div class="splash-cover" id="SplashScreenFE">
+    <img src="../android-chrome-512x512.png" alt="" srcset="" id="icon" />
+  </div> -->
+  <div id="root"></div>
+
+  <% if (process.env.REACT_APP_DEEPLINK_SCHEMA && process.env.REACT_APP_DEEPLINK_SCHEMA !='' && process.env.REACT_APP_VPAY =='1' ) { %>
+    <script type="text/javascript" charset="utf-8">
+      if (window.navigator.userAgent.indexOf('iPhone') != -1 && !window.ReactNativeWebView) {
+        var timestamp = new Date().getTime();
+        var timerDelay = 5000;
+        var processingBuffer = 2000;
+        var deeplinking_url = '%REACT_APP_DEEPLINK_SCHEMA%' + '://' + window.location
+        localStorage.setItem('_rd', 1)
+        var redirect = function (url, allow_store) {
+          window.location = url;
+          if (allow_store) {
+            localStorage.removeItem('_rd')
+            localStorage.setItem('deeplinking_url', deeplinking_url)
+          }
+          log('ts: ' + timestamp + '; redirecting to: ' + url);
+        }
+        var isPageHidden = function () {
+          var browserSpecificProps = { hidden: 1, mozHidden: 1, msHidden: 1, webkitHidden: 1 };
+          for (var p in browserSpecificProps) {
+            if (typeof document[p] !== "undefined") {
+              return document[p];
+            }
+          }
+          return false; // actually inconclusive, assuming not
+        }
+        var elapsedMoreTimeThanTimerSet = function () {
+          var elapsed = new Date().getTime() - timestamp;
+          log('elapsed: ' + elapsed);
+          return timerDelay + processingBuffer < elapsed;
+        }
+        var redirectToFallbackIfBrowserStillActive = function () {
+          var elapsedMore = elapsedMoreTimeThanTimerSet();
+          log('hidden:' + isPageHidden() + '; time: ' + elapsedMore);
+          if (isPageHidden() || elapsedMore) {
+            log('not redirecting');
+          } else {
+            if ((localStorage.getItem('_rd') == null) && localStorage.getItem('deeplinking_url') == deeplinking_url) {
+              redirect('/');
+            }
+          }
+        }
+        var log = function (msg) {
+          document.getElementById('log').innerHTML += msg + "<br>";
+        }
+        setTimeout(redirectToFallbackIfBrowserStillActive, timerDelay);
+        if (window.location.pathname != '/' && (localStorage.getItem('deeplinking_url') == null || localStorage.getItem('deeplinking_url') != deeplinking_url)) {
+          redirect(deeplinking_url, true);
+        }
+      };
+    </script>
+  <% } %>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var primaryColor = '%REACT_APP_PRIMARY_COLOR%' || '#000';
+      document.documentElement.style.setProperty('--primary-color', primaryColor);
+    });
+  </script>
+</body>
+
+</html>

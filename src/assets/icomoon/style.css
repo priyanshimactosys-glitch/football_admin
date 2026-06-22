@@ -1,0 +1,1093 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?9oky7s');
+  src:  url('fonts/icomoon.eot?9oky7s#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?9oky7s') format('truetype'),
+    url('fonts/icomoon.woff?9oky7s') format('woff'),
+    url('fonts/icomoon.svg?9oky7s#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-move-arrow:before {
+  content: "\ea05";
+}
+.icon-star-rounded:before {
+  content: "\ea03";
+}
+.icon-status-show:before {
+  content: "\ea04";
+}
+.icon-bronze-ic:before {
+  content: "\e9fc";
+}
+.icon-diamond-ic:before {
+  content: "\e9fd";
+}
+.icon-platinum-ic:before {
+  content: "\e9fe";
+}
+.icon-gold-ic:before {
+  content: "\e9ff";
+}
+.icon-silver-ic:before {
+  content: "\ea00";
+}
+.icon-elite-ic:before {
+  content: "\ea01";
+}
+.icon-thumb-ic:before {
+  content: "\ea02";
+}
+.icon-sports-info:before {
+  content: "\e9fb";
+}
+.icon-download-csv:before {
+  content: "\e9f2";
+}
+.icon-view-eye:before {
+  content: "\e9f3";
+}
+.icon-download-pdf:before {
+  content: "\e9f4";
+}
+.icon-tds:before {
+  content: "\e9f5";
+}
+.icon-res-game:before {
+  content: "\e9f1";
+}
+.icon-redeem:before {
+  content: "\e9ef";
+}
+.icon-feed:before {
+  content: "\e9f0";
+}
+.icon-draw:before {
+  content: "\e9ee";
+}
+.icon-flash-ic:before {
+  content: "\e9ed";
+}
+.icon-ic-trophy:before {
+  content: "\e9ec";
+}
+.icon-pick-team-ic:before {
+  content: "\e9eb";
+}
+.icon-respo-game:before {
+  content: "\e9ea";
+}
+.icon-gst:before {
+  content: "\e9e7";
+}
+.icon-tournament:before {
+  content: "\e9e8";
+}
+.icon-Combined:before {
+  content: "\e9e6";
+}
+.icon-cricket-bat-live:before {
+  content: "\e9dd";
+}
+.icon-challenge:before {
+  content: "\e9e1";
+}
+.icon-game-ball:before {
+  content: "\e9e2";
+}
+.icon-match:before {
+  content: "\e9e3";
+}
+.icon-sheild:before {
+  content: "\e9e4";
+}
+.icon-transaction-circle:before {
+  content: "\e9e5";
+}
+.icon-circle-line-ic:before {
+  content: "\e9dc";
+}
+.icon-nn-ic:before {
+  content: "\e9db";
+}
+.icon-fs-social:before {
+  content: "\e9d3";
+  color: #999;
+}
+.icon-flash:before {
+  content: "\e9d2";
+}
+.icon-h2h-logo:before {
+  content: "\e9d1";
+}
+.icon-star-circle:before {
+  content: "\e9cf";
+}
+.icon-quotes:before {
+  content: "\e9d0";
+}
+.icon-pie:before {
+  content: "\e9ce";
+}
+.icon-list-ic:before {
+  content: "\e9cd";
+}
+.icon-bench-substitute:before {
+  content: "\e9cc";
+}
+.icon-renewable:before {
+  content: "\e9c6";
+  color: #6b6b6b;
+}
+.icon-subscription:before {
+  content: "\e9c7";
+  color: #6b6b6b;
+}
+.icon-sub-success:before {
+  content: "\e9c8";
+  color: #6b6b6b;
+}
+.icon-unsubcribed:before {
+  content: "\e9c9";
+  color: #6b6b6b;
+}
+.icon-bench:before {
+  content: "\e9ca";
+}
+.icon-booster:before {
+  content: "\e9cb";
+}
+.icon-stock_chart:before {
+  content: "\e9c1";
+}
+.icon-statistics:before {
+  content: "\e9c2";
+}
+.icon-wishlist:before {
+  content: "\e9c3";
+}
+.icon-stock_down:before {
+  content: "\e9c4";
+}
+.icon-stock_up:before {
+  content: "\e9c5";
+}
+.icon-leaderboard:before {
+  content: "\e9c0";
+}
+.icon-pinned-ic:before {
+  content: "\e9bf";
+}
+.icon-un-mute-ic:before {
+  content: "\e9be";
+}
+.icon-mute-ic:before {
+  content: "\e9bd";
+}
+.icon-solid-info:before {
+  content: "\e9bc";
+}
+.icon-2x-point:before {
+  content: "\e9bb";
+}
+.icon-friends:before {
+  content: "\e9b8";
+}
+.icon-chat:before {
+  content: "\e9b9";
+}
+.icon-ic-chat:before {
+  content: "\e9b4";
+  color: #828282;
+}
+.icon-prize-breakup:before {
+  content: "\e9b7";
+}
+.icon-login:before {
+  content: "\e9b2";
+}
+.icon-no-currency:before {
+  content: "\e9b3";
+}
+.icon-warning:before {
+  content: "\e9b1";
+}
+.icon-filter-v2:before {
+  content: "\e9b0";
+}
+.icon-pick-team:before {
+  content: "\e9af";
+}
+.icon-versus:before {
+  content: "\e9ae";
+}
+.icon-ic-affiliate:before {
+  content: "\e9ad";
+}
+.icon-stats-ic:before {
+  content: "\e9ac";
+}
+.icon-bonuscash-ic:before {
+  content: "\e9ab";
+}
+.icon-card-ic:before {
+  content: "\e9aa";
+}
+.icon-note:before {
+  content: "\e9a7";
+}
+.icon-download1:before {
+  content: "\e9a8";
+}
+.icon-seprator:before {
+  content: "\e9a9";
+}
+.icon-linkedin:before {
+  content: "\e9a0";
+}
+.icon-twitter-empty:before {
+  content: "\e9a1";
+}
+.icon-fb-empty:before {
+  content: "\e9a2";
+}
+.icon-mail-ic:before {
+  content: "\e9a3";
+}
+.icon-location-ic:before {
+  content: "\e9a4";
+}
+.icon-phone-ic:before {
+  content: "\e9a5";
+}
+.icon-common-shape:before {
+  content: "\e9a6";
+}
+.icon-1-ic:before {
+  content: "\e99f";
+}
+.icon-wallet-ic:before {
+  content: "\e99e";
+}
+.icon-trophy-cup:before {
+  content: "\e99a";
+}
+.icon-step:before {
+  content: "\e99b";
+}
+.icon-tshirt:before {
+  content: "\e99c";
+}
+.icon-helmet:before {
+  content: "\e99d";
+}
+.icon-info-solid:before {
+  content: "\e999";
+}
+.icon-thumb:before {
+  content: "\e997";
+}
+.icon-gift:before {
+  content: "\e998";
+}
+.icon-7-ic:before {
+  content: "\e996";
+}
+.icon-search-bg:before {
+  content: "\e995";
+}
+.icon-star:before {
+  content: "\e994";
+}
+.icon-down-substitute:before {
+  content: "\e991";
+}
+.icon-up-substitute:before {
+  content: "\e992";
+}
+.icon-glasshour:before {
+  content: "\e993";
+}
+.icon-substitute:before {
+  content: "\e990";
+}
+.icon-8-ic:before {
+  content: "\e98f";
+}
+.icon-7-icn:before {
+  content: "\e98e";
+}
+.icon-5-ic:before {
+  content: "\e9b5";
+}
+.icon-2-ic:before {
+  content: "\e9b6";
+}
+.icon-megaphone:before {
+  content: "\e98d";
+}
+.icon-basketball:before {
+  content: "\e98c";
+}
+.icon-4-ic:before {
+  content: "\e9de";
+}
+.icon-coins-bal-ic:before {
+  content: "\e989";
+}
+.icon-lock-ic:before {
+  content: "\e98a";
+}
+.icon-copy-ic:before {
+  content: "\e988";
+}
+.icon-bonus-ic:before {
+  content: "\e987";
+}
+.icon-export-ic:before {
+  content: "\e986";
+}
+.icon-tick-ic:before {
+  content: "\e985";
+}
+.icon-plus-ic:before {
+  content: "\e984";
+}
+.icon-whatapp-ic:before {
+  content: "\e982";
+}
+.icon-link-ic:before {
+  content: "\e983";
+}
+.icon-delete:before {
+  content: "\e981";
+}
+.icon-promocode:before {
+  content: "\e980";
+}
+.icon-support:before {
+  content: "\e97a";
+}
+.icon-transaction:before {
+  content: "\e97b";
+}
+.icon-withdraw:before {
+  content: "\e97c";
+}
+.icon-add-cash:before {
+  content: "\e97d";
+}
+.icon-bonus1:before {
+  content: "\e97e";
+}
+.icon-deposit:before {
+  content: "\e97f";
+}
+.icon-email2:before {
+  content: "\e976";
+}
+.icon-bank:before {
+  content: "\e977";
+}
+.icon-pancard:before {
+  content: "\e978";
+}
+.icon-mobile:before {
+  content: "\e979";
+}
+.icon-camera-fill:before {
+  content: "\e967";
+}
+.icon-tickets:before {
+  content: "\e968";
+}
+.icon-trophy2-ic:before {
+  content: "\e969";
+}
+.icon-vs-ic:before {
+  content: "\e96c";
+}
+.icon-badge:before {
+  content: "\e973";
+}
+.icon-stop-watch:before {
+  content: "\e961";
+}
+.icon-android-logo:before {
+  content: "\e975";
+}
+.icon-ic-download:before {
+  content: "\e974";
+}
+.icon-ic-team:before {
+  content: "\e96f";
+}
+.icon-ic-privacy:before {
+  content: "\e96e";
+}
+.icon-ic_camera:before {
+  content: "\e96d";
+}
+.icon-ic-contact:before {
+  content: "\e96b";
+}
+.icon-ic-info:before {
+  content: "\e966";
+}
+.icon-icon-more-large:before {
+  content: "\e96a";
+}
+.icon-alarm-new:before {
+  content: "\e965";
+}
+.icon-icon-ground:before {
+  content: "\e963";
+}
+.icon-ic-pinned:before {
+  content: "\e960";
+}
+.icon-nextArrow:before {
+  content: "\e95f";
+}
+.icon-nextArrow1:before {
+  content: "\ea29";
+}
+.icon-profile:before {
+  content: "\e962";
+}
+.icon-trophy-cancelled:before {
+  content: "\e95e";
+}
+.icon-bonus:before {
+  content: "\e95c";
+}
+.icon-download-circle:before {
+  content: "\e95b";
+}
+.icon-lock .path1:before {
+  content: "\e957";
+  color: rgb(51, 51, 51);
+}
+.icon-lock .path2:before {
+  content: "\e970";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon-lock .path3:before {
+  content: "\e971";
+  margin-left: -1em;
+  color: rgb(33, 33, 33);
+}
+.icon-lock .path4:before {
+  content: "\e972";
+  margin-left: -1em;
+  color: rgb(33, 33, 33);
+}
+.icon-redeem1:before {
+  content: "\e958";
+}
+.icon-rules:before {
+  content: "\e959";
+}
+.icon-history:before {
+  content: "\e95a";
+}
+.icon-switch-team:before {
+  content: "\e956";
+}
+.icon-linkdin:before {
+  content: "\e955";
+}
+.icon-like-empty:before {
+  content: "\e953";
+}
+.icon-reply:before {
+  content: "\e954";
+}
+.icon-admin:before {
+  content: "\e952";
+}
+.icon-like:before {
+  content: "\e951";
+}
+.icon-instagram:before {
+  content: "\e94c";
+}
+.icon-comment:before {
+  content: "\e94d";
+}
+.icon-dislike:before {
+  content: "\e94e";
+}
+.icon-fire:before {
+  content: "\e94f";
+}
+.icon-twitter:before {
+  content: "\e950";
+}
+.icon-download:before {
+  content: "\e94b";
+}
+.icon-careers:before {
+  content: "\e946";
+}
+.icon-message:before {
+  content: "\e947";
+}
+.icon-leaderboard1:before {
+  content: "\e948";
+}
+.icon-envelop:before {
+  content: "\e949";
+}
+.icon-redeem-coins:before {
+  content: "\e94a";
+}
+.icon-badminton:before {
+  content: "\e942";
+}
+.icon-10-ic:before {
+  content: "\e9df";
+}
+.icon-football:before {
+  content: "\e943";
+}
+.icon-tennis:before {
+  content: "\e944";
+}
+.icon-11-ic:before {
+  content: "\e9e0";
+}
+.icon-boxing:before {
+  content: "\e945";
+}
+.icon-more:before {
+  content: "\e93d";
+}
+.icon-wallet:before {
+  content: "\e93e";
+}
+.icon-wall:before {
+  content: "\e93f";
+}
+.icon-refer:before {
+  content: "\e940";
+}
+.icon-my-contests:before {
+  content: "\e941";
+}
+.icon-circular-menu:before {
+  content: "\e93b";
+}
+.icon-cross-circular:before {
+  content: "\e93c";
+}
+.icon-bell:before {
+  content: "\e93a";
+}
+.icon-clock:before {
+  content: "\e939";
+}
+.icon-thumbs-down:before {
+  content: "\e937";
+}
+.icon-thumbs-up:before {
+  content: "\e938";
+}
+.icon-coins:before {
+  content: "\e936";
+}
+.icon-calendar-ic:before {
+  content: "\e935";
+}
+.icon-debit:before {
+  content: "\e933";
+}
+.icon-credit:before {
+  content: "\e934";
+}
+.icon-ruppee:before {
+  content: "\e932";
+}
+.icon-link:before {
+  content: "\e92f";
+}
+.icon-email:before {
+  content: "\e930";
+}
+.icon-whatsapp:before {
+  content: "\e931";
+}
+.icon-mail:before {
+  content: "\e92d";
+}
+.icon-trophy-ic:before {
+  content: "\e92e";
+}
+.icon-reload:before {
+  content: "\e91c";
+}
+.icon-add-user:before {
+  content: "\e92c";
+}
+.icon-calendar:before {
+  content: "\e91d";
+}
+.icon-standings:before {
+  content: "\e91e";
+}
+.icon-edit-line:before {
+  content: "\e91f";
+}
+.icon-share:before {
+  content: "\e920";
+}
+.icon-add-circular:before {
+  content: "\e92b";
+}
+.icon-logout:before {
+  content: "\e92a";
+}
+.icon-league-code:before {
+  content: "\e929";
+}
+.icon-file:before {
+  content: "\e91b";
+}
+.icon-question:before {
+  content: "\e921";
+}
+.icon-vessel:before {
+  content: "\e922";
+}
+.icon-notification:before {
+  content: "\e923";
+}
+.icon-user:before {
+  content: "\e924";
+}
+.icon-Wallet:before {
+  content: "\e925";
+}
+.icon-trophy:before {
+  content: "\e926";
+}
+.icon-Winner:before {
+  content: "\e927";
+}
+.icon-home:before {
+  content: "\e928";
+}
+.icon-bat:before {
+  content: "\e919";
+}
+.icon-remove:before {
+  content: "\e91a";
+}
+.icon-eye:before {
+  content: "\e917";
+}
+.icon-eye-cancel:before {
+  content: "\e918";
+}
+.icon-tick-circular:before {
+  content: "\e916";
+}
+.icon-arrow-down:before {
+  content: "\e914";
+}
+.icon-arrow-up:before {
+  content: "\e915";
+}
+.icon-return:before {
+  content: "\e90e";
+}
+.icon-listview:before {
+  content: "\e90f";
+}
+.icon-minus-square:before {
+  content: "\e910";
+}
+.icon-plus:before {
+  content: "\e911";
+}
+.icon-search:before {
+  content: "\e912";
+}
+.icon-info:before {
+  content: "\e913";
+}
+.icon-info-down:before {
+  content: "\e95d";
+}
+.icon-g:before {
+  content: "\e90b";
+}
+.icon-m:before {
+  content: "\e90c";
+}
+.icon-tick:before {
+  content: "\e90d";
+}
+.icon-pitch:before {
+  content: "\e902";
+}
+.icon-navigation:before {
+  content: "\e907";
+}
+.icon-filter:before {
+  content: "\e908";
+}
+.icon-left-arrow:before {
+  content: "\e909";
+}
+.icon-close:before {
+  content: "\e90a";
+}
+.icon-arrow-sort:before {
+  content: "\e901";
+}
+.icon-next-btn:before {
+  content: "\e900";
+}
+.icon-check:before {
+  content: "\e903";
+}
+.icon-edit:before {
+  content: "\e904";
+}
+.icon-facebook:before {
+  content: "\e905";
+}
+.icon-g-plus:before {
+  content: "\e906";
+}
+.icon-edit-copy:before {
+  content: "\e964";
+}
+.icon-timer:before {
+  content: "\e9d4";
+}
+.icon-time:before {
+  content: "\e9d5";
+}
+.icon-user2:before {
+  content: "\e9d6";
+}
+.icon-calendar2:before {
+  content: "\e9d7";
+}
+.icon-pick:before {
+  content: "\e9d9";
+}
+.icon-send:before {
+  content: "\e98b";
+}
+.icon-sound-unmute:before {
+  content: "\e9d8";
+}
+.icon-sound-mute:before {
+  content: "\e9da";
+}
+.icon-copy:before {
+  content: "\e9f6";
+}
+.icon-track:before {
+  content: "\e9f7";
+}
+.icon-pin-solid:before {
+  content: "\e9f8";
+}
+.icon-filter-ic:before {
+  content: "\e9f9";
+}
+.icon-h2h_ic:before {
+  content: "\e9fa";
+}
+.icon-ic-timer:before {
+  content: "\ea06";
+}
+.icon-ic-question:before {
+  content: "\ea07";
+}
+.icon-alarm-ic:before {
+  content: "\ea08";
+}
+.icon-transfer-out:before {
+  content: "\ea09";
+}
+.icon-transfer-in:before {
+  content: "\ea0a";
+}
+.icon-email-plus:before {
+  content: "\ea0b";
+}
+.icon-ic-stats:before {
+  content: "\ea0c";
+}
+.icon-edit-square:before {
+  content: "\ea0d";
+}
+.icon-x-twitter:before {
+  content: "\ea0e";
+}
+.icon-golf-bold:before {
+  content: "\ea0f";
+}
+.icon-down-arrow:before {
+  content: "\ea10";
+}
+.icon-lock1:before {
+  content: "\ea11";
+}
+.icon-price:before {
+  content: "\ea12";
+}
+.icon-sports-15:before {
+  content: "\ea13";
+}
+.icon-sports-3:before {
+  content: "\ea14";
+}
+.icon-sports-2:before {
+  content: "\ea15";
+}
+.icon-sports-9:before {
+  content: "\ea16";
+}
+.icon-sports-13:before {
+  content: "\ea17";
+}
+.icon-sports-11:before {
+  content: "\ea18";
+}
+.icon-sports-7:before {
+  content: "\ea19";
+}
+.icon-sports-5:before {
+  content: "\ea1a";
+}
+.icon-sports-1:before {
+  content: "\ea1b";
+}
+.icon-sports-4:before {
+  content: "\ea1c";
+}
+.icon-sports-8:before {
+  content: "\ea1d";
+}
+.icon-sports-0:before {
+  content: "\ea1e";
+}
+.icon-prize-week:before {
+  content: "\ea1f";
+}
+.icon-double-arrow:before {
+  content: "\ea20";
+}
+.icon-trases-ic:before {
+  content: "\ea21";
+}
+.icon-verses-ic:before {
+  content: "\ea22";
+}
+.icon-switch-match:before {
+  content: "\ea23";
+}
+.icon-bonus-footer:before {
+  content: "\ea24";
+}
+.icon-first-footer:before {
+  content: "\ea25";
+}
+.icon-m-lineup-f:before {
+  content: "\ea26";
+}
+.icon-cup-f:before {
+  content: "\ea27";
+}
+.icon-guarnted-f:before {
+  content: "\ea28";
+}
+.icon-switch-team-ic:before {
+  content: "\ea2a";
+}
+.icon-up_down:before {
+  content: "\ea2b";
+}
+.icon-stats-chart:before {
+  content: "\ea2c";
+}
+.icon-tick-zigzag:before {
+  content: "\ea2d";
+}
+.icon-team-preview:before {
+  content: "\ea2e";
+}
+.icon-generate-teams:before {
+  content: "\ea2f";
+}
+.icon-fire-ic:before {
+  content: "\ea30";
+}
+.icon-lineupout-ic:before {
+  content: "\ea31";
+}
+.icon-two-dots:before {
+  content: "\ea32";
+}
+.icon-parti-ic:before {
+  content: "\ea33";
+}
+.icon-zigzag-arrow:before {
+  content: "\e9e9";
+}
+.icon-trade-fill:before {
+  content: "\ea34";
+}
+.icon-merchandise-ic:before {
+  content: "\ea35";
+}
+.icon-exited-return:before {
+  content: "\ea37";
+}
+.icon-clock-five:before {
+  content: "\ea38";
+}
+.icon-stand-ldr:before {
+  content: "\ea39";
+}
+.icon-ot-cancel:before {
+  content: "\ea3a";
+}
+.icon-exit-disabled:before {
+  content: "\ea3b";
+}
+.icon-plus-circled:before {
+  content: "\ea3c";
+}
+.icon-code-ic:before {
+  content: "\ea3d";
+}
+.icon-guranteed-ic:before {
+  content: "\ea3e";
+}
+.icon-edit-5:before {
+  content: "\ea40";
+}
+.icon-switch-ic:before {
+  content: "\ea3f";
+}
+.icon-arrow-down-ic:before {
+  content: "\ea41";
+}
+.icon-arrow-up-ic:before {
+  content: "\ea42";
+}
+.icon-arrow-down-fill:before {
+  content: "\ea43";
+}
+.icon-arrow-up-fill:before {
+  content: "\ea44";
+}
+.icon-circular-ic:before {
+  content: "\ea45";
+}
+.icon-decrease-ic:before {
+  content: "\ea46";
+}
+.icon-pts-circle:before {
+  content: "\ea47";
+}
+.icon-stadium-ic:before {
+  content: "\ea48";
+}
+.icon-light-arrow:before {
+  content: "\ea49";
+}
+.icon-down-ar:before {
+  content: "\ea4a";
+}
+.icon-up-ar:before {
+  content: "\ea4b";
+}
+.icon-bench-ic-my-team:before {
+  content: "\e9ba";
+}
+.icon-flexible-ic:before {
+  content: "\ea36";
+}
+.icon-single-team:before {
+  content: "\ea4c";
+}
+.icon-order-book:before {
+  content: "\ea4d";
+}
+.icon-pacer-ball:before {
+  content: "\ea4e";
+}
+.icon-spinner-ball:before {
+  content: "\ea4f";
+}
+.icon-first_pos:before {
+  content: "\ea50";
+}
+.icon-gst-icon-ic:before {
+  content: "\ea51";
+}
+.icon-icon-tax:before {
+  content: "\ea52";
+}
+.icon-trending:before {
+  content: "\ea53";
+}
+.icon-relevance:before {
+  content: "\ea54";
+}
+.icon-scissor-ic:before {
+  content: "\ea55";
+}
+.icon-invite-ic:before {
+  content: "\ea56";
+}
+.icon-kyc-ic:before {
+  content: "\ea57";
+}
+.icon-currency-inner:before {
+  content: "\ea58";
+}
+.icon-percantage-ic:before {
+  content: "\ea59";
+}
+.icon-lang:before {
+  content: "\ea5a";
+}
+.icon-badge-svgrepo:before {
+  content: "\ea5b";
+}
+.icon-circle-minus:before {
+  content: "\ea5c";
+}
+.icon-time-lock:before {
+  content: "\ea5d";
+}
+.icon-gplus-arrow:before {
+  content: "\ea5e";
+}

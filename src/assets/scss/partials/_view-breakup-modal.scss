@@ -1,0 +1,211 @@
+.view-breakup-modal {
+    @media (max-width:$window_width) {
+        top: auto;
+        position: fixed;
+        left: 0;
+        bottom: 0;
+    }
+
+    .img-coin {
+        width: 14px;
+        height: 14px;
+    }
+
+    .modal-content {
+        @media (max-width:$window_width) {
+            border-radius: 16px 16px 0 0;
+        }
+    }
+
+    .modal-header {
+        border: none;
+        border-bottom: solid 1px #EDEDED;
+        text-align: center;
+        padding: 8px 30px;
+        line-height: 1.4;
+    }
+
+    .modal-body {
+        padding: 0;
+        min-height: 75vh;
+        height: 75vh;
+        overflow: auto;
+         @include desktop-styles {
+            margin-bottom: 15px;
+            height: auto;
+            max-height: 85vh;
+            min-height: auto;
+         }
+
+    }
+
+    .winning-breakup-header {
+        .cross-icon-view {
+            position: absolute;
+            top: 20px;
+            cursor: pointer;
+            z-index: 1;
+            left: 20px;
+
+            i {
+                color: $body_text_color2;
+                font-size: $font-base;
+            }
+        }
+
+        .winning-breakup-text {
+            color: $body_text_color2;
+            font-size: $font-size-medium;
+            font-weight: 700;
+        }
+
+        .team-name-breakup {
+            color: $lf-text-color;
+            font-size: $font-base;
+        }
+    }
+
+    .winning-breakup-body {
+        .congretulation-view-border {
+            border-bottom: 4px solid $gray-170;
+        }
+
+        .congretulation-view {
+            padding: 17px;
+
+
+            .congretulation-text {
+                color: $body_text_color2;
+                font-size: $font-size-medium;
+                font-weight: 700;
+                letter-spacing: 0.3px;
+            }
+
+            .won-text-winning {
+                color: $medium_green;
+                font-size: $font-size-small;
+                font-weight: 700;
+                letter-spacing: 0.22px;
+            }
+
+            .contest-details-text {
+                color: $body_text_color2;
+                font-size: $font-base;
+                font-weight: 700;
+                letter-spacing: 0.26px;
+                text-transform: capitalize;
+            }
+        }
+
+        .contest-details-container {
+            // padding: 0 17px;
+
+            .contest-details-view {
+                padding: 0 17px;
+                border-top: 4px solid $gray-170;
+
+                .contest-name-view {
+                    color: $body_text_color2;
+                    font-size: $font-size-small;
+                    font-weight: 700;
+                    letter-spacing: -0.3px;
+                    padding: 12px 0;
+                    border-bottom: 1px solid #E9E9E9;
+                    text-transform: capitalize;
+                }
+
+                .prize-spots-entry-view {
+                    padding: 12px 0 10px;
+                    display: flex;
+                    justify-content: space-between;
+                    border-bottom: 1px solid #E9E9E9;
+
+                    .winning-pool-text {
+                        color: $secondory_text_color;
+                        font-size: $font-size-small;
+                        letter-spacing: 0.3px;
+                    }
+
+                    .sopts-view {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                    }
+
+                    .entry-view {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: end;
+                    }
+
+                    .spots-entry-value {
+                        color: $secondory_text_color;
+                        font-size: $font-base;
+                        font-weight: 700;
+                        letter-spacing: 0.26px;
+                        display: flex;
+                        align-items: center;
+
+                        .img-coin {
+                            width: 14px;
+                            height: 14px;
+                        }
+                    }
+
+                    .prize-pool-view {
+                        .prize-pool-value {
+                            color: $body_text_color2;
+                            font-size: $font-base;
+                            font-weight: 700;
+                            letter-spacing: 0.26px;
+                            max-width: 180px;
+                            overflow: hidden;
+                            white-space: nowrap;
+                        }
+                    }
+                }
+            }
+        }
+
+        .winning-from-team-con {
+            padding: 0 17px;
+
+            // border-bottom: 1px dashed #E9E9E9;
+            .winning-from-team-view {
+                padding: 12px 0;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                border-bottom: 1px dashed #E9E9E9;
+
+                .winning-team-text {
+                    color: $secondory_text_color;
+                    font-size: $font-size-small;
+                    letter-spacing: 0.3px;
+                }
+
+                .winning-team-text-value {
+                    max-width: 180px;
+                    overflow: hidden;
+                    white-space: nowrap;
+                }
+            }
+
+            .total-contest-view {
+                padding: 12px 0 34px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                .total-contest-value {
+                    color: $body_text_color2;
+                    font-size: $font-size-small;
+                    letter-spacing: 0.3px;
+                    font-weight: 700;
+                }
+            }
+        }
+
+    }
+
+}

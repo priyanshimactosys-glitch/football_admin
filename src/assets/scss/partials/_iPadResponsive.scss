@@ -1,0 +1,408 @@
+.web-body-container {
+    .default-footer.is_responsive{
+        @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+            display: none
+        }
+    }
+}
+// .onboarding-container.is_responsive {
+//     .onboarding-container {
+//         .mobile-logo-only {
+//             @media only screen and (max-width: $breakpoint-large-down) and (min-width: $window-width)  {
+//                 display: block;
+//                 margin: 0 auto 30px;
+//             }
+//         }
+//     }
+// }
+
+.pickem-tour-container{
+    .tourna-rgt-pickem {
+        .live-upcoming-normal {
+            .upcoming-card-row .PTCard-wrap{
+                @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+                    flex: 1 1 31.2%;
+                    max-width: 32.2%;
+                }
+                @media only screen and (max-width: $breakpoint-large-down) and (min-width: $window-width)  {
+                    flex: 1 1 48%;
+                    max-width: 50%;
+                }
+            }
+        }
+    }
+    &.is_responsive {
+        .upcoming-card-row {
+            .PTCard-wrap-dfs {
+                @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+                    flex: 1 1 31.2% !important;
+                    max-width: 32.2% !important;
+                }
+                @media only screen and (max-width: $breakpoint-large-down) and (min-width: $window-width)  {
+                    flex: 1 1 48% !important;
+                    max-width: 50% !important;
+                }
+            }
+        }
+    }
+}
+.PTCard-desktop-Upcoming {
+    .dfs-tournament-crd-main{
+        &.dfs-tournament-crd-main.dm-lobby-single-tour{
+            &.is_responsive.is-tablet-view{
+                @media only screen and (max-width: $breakpoint-large-down) and (min-width: $window-width)  {
+                    width: 100%;
+                    margin-right: 0;
+                    height: auto;
+                    padding: 15px;
+                    min-height: 60px;
+                }
+            }
+        }
+    }
+}
+.responsive-container{
+    &.is_responsive.is-tablet-view {
+        &.fixture-detail{
+            margin-top: 5px;   
+        }
+        @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {             
+            .left-column{
+                display: none;
+            }
+            .right-column{
+                width: 730px;
+                margin: 0 auto;
+                .scorecard-wrap{
+                    min-height: 450px;
+                }
+            }
+        }    
+    }
+}
+.outer-btm-new{
+    &.is-tablet-view {
+        @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+            left: 0;
+            right: 0;
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 380px;
+        }
+    }
+}
+.page-title-block{
+    &.is-tablet-view {
+        @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+            display: flex;
+            width: 730px;
+            margin: 0 auto;
+        }
+    }
+}
+.private-contest-main-wrap{
+    &.privatecreate.is-tablet-view{
+        @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {    
+            .tab-group{
+                display: block;
+                margin-top: 20px;
+                padding-left: 0;
+                padding-right: 0;
+                max-width: 730px;
+                margin: 15px auto 0;
+                ul{
+                    max-width: 390px;
+                    margin: 0 auto;
+                }
+            }         
+            .left-column{
+                display: block !important;
+                flex: 1;
+                width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+                max-width: 730px;
+                .pickem-tournament-join{
+                    display: none;
+                    &.selected{
+                        display: flex;
+                        flex: 1;
+                        .pickem-tournament-join{
+                            display: none;
+                            &.selected {
+                                display: flex;
+                            }
+                        }
+                    }
+                }
+            }
+            .right-column{
+                display: none;     
+                &.selected {
+                    display: block;
+                }         
+            }
+        }
+    }
+}
+.roster-main-mob{
+    @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {        
+        .field-view-right{
+            left: 0;
+            right: 0;
+            max-width: 100% !important;
+            background-color: rgba($black, $alpha: .7);
+            position: fixed !important;
+            .field-view-cross-button-container{
+                max-width: 550px;
+                margin: 0 auto;
+            }
+            .team-count-view{
+                margin-right: 44px;
+            }
+            &.is-tablet-view{
+                display: none;                
+            }
+        }   
+    }
+    .roster-header.is-tablet-view {
+        tbody td{
+            &.score-td {
+                width: 19%;
+                div{
+                    justify-content: center;
+                }
+            }
+            &.salary-td{
+                width: 23%;
+                div{
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}
+.web-container.is-tablet-view {
+    &.roster-web-container.is-tablet-view{
+        @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+            max-width: 730px !important;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .roster-footer {
+            display: block;
+            .btn-wrap{
+                justify-content: center;
+                gap: 20px;
+            }
+            .btn-container{
+                &.single-btn{
+                    width: auto;
+                }            }
+            .btn-wrap .btn-primary{
+                max-width: 150px;
+                margin: 0;
+            }
+        }
+        .btn-container-fld{
+            display: none;
+        }        
+    }
+    .main-roster-field {
+        .main-roster-btn.is_responsive{
+            display: none;
+        }
+        &.is_responsive{
+            flex: unset;
+        }
+    }
+    .responsive-container.is-tablet-view{
+        flex-direction: column;
+        .main-roster-wrap{
+            width: 730px;
+            border-radius: 10px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .roster-footer{
+            right: 0;
+        }        
+    }
+    .select-captain-btn.is-tablet-view{
+        position: static;
+        margin-top: 10px;
+        border-radius: 50px;
+        max-width: 350px;
+        display: block;
+    }
+    &.main-roster-container.is-tablet-view{
+        .main-roster-field{
+            display: none !important;
+        }        
+    }
+    &.select-captian-container.is-tablet-view{
+        .responsive-container.is-tablet-view{
+            width: 730px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .main-roster-field{
+            display: none;
+        }
+        .field-view-right{
+            left: 0;
+            right: 0;
+            max-width: 100% !important;
+        }
+    }
+    &.select-captian-container{
+        .lineup-list-view{
+            max-height: 524px;
+        }
+    }
+}
+.bench-player-view{
+    &.field-view-right.is-tablet-view{
+        background-color: rgba($black, $alpha: .7);
+        top: 0 !important;
+        .field-view-cross-button-container{
+            max-width: 520px;
+            margin: 0 auto;
+        }
+    }
+}
+.private-contest-parent{
+    &.is_responsive.is-tablet-view{
+        padding: 0;
+    }
+}
+.my-joined-contest-container.my-joined-Tablet {
+    .my-joined-contest-text{
+        width: 25%;
+    }
+    .tournament-joind-contest {
+        .joined-view{
+            width: 44%;
+            flex: 1;
+        }
+    }
+}
+.leaderboard-bg-texture.is_responsive.is-tablet-view {
+    .leaderboard-new-wrap{
+        max-width: 730px;
+    }
+}
+
+.up-licomp-main.is-tablet-view{
+    .pickem-fixture-list.is_responsive{
+        width: 100%;
+    }
+    .pickem-lft-ulc{
+        width: 100%;        
+    }
+    .pickem-rgt-ldr{
+        display: none;
+    }
+}
+.team-tour-main.is-tablet-view{
+    .pickem-tour-rgt-join{
+        display: none;
+    }
+}
+.field-view-modal.is_responsive{
+        &.is-tablet-view{
+        background-color: rgba($black, $alpha: .7);
+        top: 0;
+        padding-top: 40px;
+        &.field-view-right{
+            padding-top: 40px !important; 
+        }
+        .field-view-container{
+            height: calc(100% - 60px); 
+        }
+        .field-view-cross-button-container{
+            // max-width: 520px;
+            // margin-left: auto;
+            // margin-right: auto;
+            .developed-by-container{
+                top: 10px;
+            }
+        }
+        .powered-by{
+            bottom: 50px;
+            max-width: 520px;
+        }
+    }
+}
+.tour-backheader.tour-backheader-new{
+    &.is-tablet-view{
+        .tour-back-title{
+            max-width: 50%;
+        }
+    }
+}
+.dfs-tabinn-show.is-tablet-view{
+    .mour-tour-wrap{
+        display: flex;
+        margin-top: 20px;
+        .more-tour-info{
+            display: flex;
+            flex: 1;
+            .btm-sec{
+                flex-direction: column;
+                border-left: 1px dashed #E1E1E1;
+                margin-left: auto;
+                width: 150px;
+                gap: 15px;
+            }
+            .top-sec{
+                border-bottom: transparent;
+            }
+        }
+    }
+    .team-tour-main{
+        display: none;
+    }  
+}
+.filter-tabview.is-tablet-view{
+    display: block !important;
+    transform: unset !important;
+    background-color: transparent !important;
+    top: 12px !important;
+    box-shadow: none !important;
+    .icon-plus{
+        top: -1px !important;
+        transform: unset !important;
+    }
+    .icon-filter-ic{
+    @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width){
+        display: none;
+    }
+}
+}
+.slide-pane__overlay{
+    @media only screen and (max-width: $breakpoint-ipad-large) and (min-width: $window-width)  {
+        &.filter-tablarge{    
+            max-width: inherit;
+            .ReactModal__Content--after-open{
+                max-width: 550px;
+                margin: 0 auto;
+                left: 0;
+                right: 0;
+                border-radius: 10px !important;
+                overflow: hidden; 
+                top: 50%;
+                bottom: auto !important;
+                transform: translateY(-50%) !important;
+                .slide-pane__content .filter-body{
+                    max-height: 320px;
+                    .entry-fee-container{
+                        gap: 10px;
+                        justify-content: start;
+                    }
+                }
+            }
+        }
+        
+    }
+}

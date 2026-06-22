@@ -1,0 +1,20 @@
+{
+  "name": "grunt-hosting",
+  "version": "1.0.0",
+  "description": "Deploy a ReactJS app to S3 using GruntJS.",
+  "main": "Gruntfile.js",
+  "scripts": {
+    "start": "grunt deploy --force"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "dotenv": "^16.5.0",
+    "grunt": "^1.6.1",
+    "grunt-aws-s3": "^2.0.2",
+    "grunt-cloudfront": "^0.2.2",
+    "grunt-contrib-clean": "^2.0.1",
+    "grunt-contrib-copy": "^1.0.0",
+    "load-grunt-tasks": "^5.1.0"
+  }
+}

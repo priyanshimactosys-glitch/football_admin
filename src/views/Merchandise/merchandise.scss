@@ -1,0 +1,139 @@
+.content-dtamin-merchanidse{
+    padding: 20px !important;
+.merchndise-source-view{
+    .game-type-view{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        cursor: pointer;
+        &:last-child{
+            .game-type-view{
+                margin-bottom: 0;
+            }
+        }
+        .game-type-name{
+            font-size: $font-size-medium;
+            // font-family: $font-roboto;
+            font-weight: 700;
+            color: $body_text_color2;
+            position: relative;
+            z-index: 1;
+            padding-left: 15px;
+            margin-left: -20px;
+            &::before{
+                content: "";
+                background-image: linear-gradient(90deg, rgba(var(--primary-color), 1) 1%, rgba($white, 1) 100%);
+                opacity: 0.15;
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 5px;
+                bottom: 5px;
+                z-index: -1;
+            }
+        }
+        .arrow-view{
+            i{
+                color: $team-border-color;
+                font-size: $font-size-small;
+                cursor: pointer;
+            }
+        }
+    }
+    .team-container-winning{
+        background-color: $white;
+        border-radius: 10px;        
+        margin-bottom: 16px;
+        cursor: pointer;
+        border: 1px solid $app_text_color;
+        .inarrow {
+            display: flex;
+            justify-content: center;
+            transform: rotate(90deg);
+            height: 24px;
+            position: relative;
+            margin-bottom: 8px;
+            color: var(--primary-color);
+            overflow: hidden;
+            margin: 0 auto 10px;
+            width: 24px;
+            .icon-arrow-right{
+                font-size: 8px; 
+                margin-left: -4px;
+            }
+            &.arup{
+                transform: rotate(-90deg);  
+                margin-top: 8px;
+                margin-bottom: 0;
+            }
+        }
+        .team-container-up{
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 14px 0 14px;
+        }
+        .team-name-view{
+            .team-name{
+                background-color: rgba(var(--primary-color), 0.15);
+                font-size: $font-size-small;
+                padding: 3px 5px;
+                line-height: 1;
+                border-radius: 20px;
+                margin-bottom: 6px;
+            }
+        }
+        .merchandise-winning{
+            text-align: center;
+            font-size: $font-base;
+        }
+        .merchandise-win{
+            font-size: $font-size-h3;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        .team-container-bottom{
+            border-top: 1px solid $app_text_color;
+            .serial-view{
+                width: 30px;
+                text-align: center;
+            }          
+            .table-Header-view{
+                display: flex;
+                justify-content: space-between;
+                font-size: 10px;
+                padding: 2px 15px;
+            }
+            .serial-view{
+                width: 3%;
+                text-align: center;
+            }
+            .contest-name{
+                width: 50%;
+                text-align: center;
+            }
+            .merchandise-color-changes{
+                color: $help_text_color !important;
+            }
+            .merchandise-name{
+                font-weight: 500;
+                color: var(--primary-color);
+                width: 15%;
+                text-align: right;
+            }
+            .table-body-view{
+                display: flex;
+                justify-content: space-between;
+                padding: 2px 15px;
+                font-size: $font-size-small;
+                &:nth-child(even){
+                    background-color: rgba(var(--primary-color), 0.15);
+                }
+            }
+        }
+    }
+}
+}
+.no-data-view-merchanidse{
+    height: 50vh;
+    margin: 20% auto 0;
+}

@@ -1,0 +1,89 @@
+
+.head-bg-strip{
+    position: relative;
+    font-size: 18px;
+    &:before{
+        content: '';
+        display: block;
+        height: 90%;
+        width: 100%;
+        opacity: 0.15;
+        position: absolute;
+        left: -25px;
+        top: -1px;
+        background: linear-gradient(270deg, #F2F2F2 0%, var(--primary-color) 100%);
+    }
+    &.txtnowrap{
+      white-space: nowrap;
+      font-family: $font-trim-semibold;
+      text-transform: none;
+      font-size: 15px !important;
+      &::before{
+        opacity: 0;
+      }
+    }
+    .icon-question{
+      width: 18px;
+      height: 18px;
+      color: $body_text_color2;
+      font-size: $font-base;
+      font-family: $font-roboto;
+      margin-left: 4px;
+      text-align: center;
+      cursor: pointer;
+      font-style: normal;
+      display: inline-block;
+     line-height: 17px;
+     position: relative;
+     z-index: 1;
+  }
+}
+.decoration-under{
+    text-decoration: underline;
+}
+.top-section-heading{
+    &.md{
+      @include customFontFamily($font-roboto);
+      font-weight: 700;
+      color: $gray-900;
+      &.spc-none{
+        padding: 0;
+      }
+      a{
+        font-weight: 500;
+      }
+    }
+}
+.help-dfs-txt{
+    color: $help_text_color;
+    font-size: 14px;
+    text-align: center;
+    padding: 0 0 16px;
+}
+.header-fixed-strip{
+  .dfs-rt-mobile{
+    display: flex;
+    justify-content: flex-end;
+    .btn-link-txt{
+      color: var(--primary-color);
+      font-weight: 500;
+      font-size: $font-base;
+      font-family: $font-trim-medium;
+      text-decoration: none;
+      margin-right: 0;
+      display: flex;
+      align-items: center;
+      &.dot-ellipse{
+        &::before{
+          content: "";
+          border-radius: 10px;
+          width: 4px;
+          height: 4px;
+          background-color: $body_text_color2;
+          display: inline-block;
+          margin: 0 8px;
+        }
+      }
+    }
+  }
+  }

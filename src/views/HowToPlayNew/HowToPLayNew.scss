@@ -1,0 +1,79 @@
+.dfs-how-to-play-container{
+    padding: 40px;
+     @media (max-width : "550px") {
+        padding: 20px;
+     }
+    .dfs-rules-view{
+            background-color: $white;
+            padding: 10px;
+            border: .5px solid #282e48;
+            border-radius: 6px;
+            font-size: $font-base;
+            color: #282e48;
+    } 
+    .htp-T-heading-block{
+        .name{
+            font-size: $font-size-medium;
+            // font-family: $font-roboto;
+            font-weight: 700;
+            margin-left: 10px;
+            color: $black;
+        }
+    }  
+    .heading-view{
+        text-align: left;
+        margin-top: 10px;
+        // font-family: $font-roboto;
+        font-size: $font-base;
+        span{
+            color: $primary_text_color;
+            // font-family: $font-roboto;
+            font-weight: 700;
+        }
+    }
+    .footer-content-view{
+        .footer-text{
+            font-size: $font-base;
+            // font-family: $font-roboto;
+            margin-left: 10px;
+            color: $black;
+            .anker-tag-view{
+                color: var(--primary-color);
+                cursor: pointer;
+                // font-family: $font-roboto;
+                font-weight: 700;
+            }
+    }
+    }
+    .check-url-view{
+        font-size: $font-base;
+        // font-family: $font-roboto;
+        font-weight: 700;
+        margin-top: 20px;
+        a{
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+    }
+    .image-view-desktop{
+        margin-top: 20px;
+        display: block;  
+        img{
+            width: 100%;
+        }
+        @media (max-width : 768px) {
+            display: none;
+        }
+    }
+    .image-view-mobile{
+        margin-top: 20px;
+        display: none;
+        img{
+            height: 200px;
+        }
+        @media (max-width : 768px) {
+            display: flex;
+            justify-content: center;
+        }
+    }
+}

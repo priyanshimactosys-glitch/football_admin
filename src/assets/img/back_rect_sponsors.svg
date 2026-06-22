@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="116px" height="51px" viewBox="0 0 116 51" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Rectangle Copy 12</title>
+    <defs>
+        <path d="M15.2446122,0 L100.755388,0 C104.517733,-7.37439997e-15 107.771671,2.62161543 108.572199,6.29780879 L114.887248,35.2978088 C115.827342,39.6149147 113.089733,43.8767175 108.772628,44.8168117 C108.213416,44.9385857 107.642753,45 107.070436,45 L8.9295637,45 C4.5112857,45 0.9295637,41.418278 0.9295637,37 C0.9295637,36.4276838 0.990978045,35.8570198 1.112752,35.2978088 L7.42780051,6.29780879 C8.22832946,2.62161543 11.4822666,7.79655903e-15 15.2446122,0 Z" id="path-1"></path>
+        <filter x="-0.9%" y="-6.7%" width="101.8%" height="126.7%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="6" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.121066434 0" type="matrix" in="shadowOffsetOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Rectangle-Copy-12">
+            <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+            <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>

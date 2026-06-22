@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "views/*": ["views/*"],
+      "Component/*": ["Component/*"],
+    }
+  },
+  "include": ["src", "checkImageSrc.test.js"]
+}

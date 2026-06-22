@@ -1,0 +1,432 @@
+.how_to_play_view {
+  .How_header_text {
+    color: $darkT_ternary;
+    font-weight: 800;
+    font-size: $font-base;
+    line-height: 34px;
+    text-align: center;
+    padding-top: 20px;
+  }
+  .How_play_img {
+    margin: 28px 20px 26px 20px;
+    display: flex;
+    justify-content: center;
+    img {
+      height: 426px;
+      width: auto;
+    }
+  }
+  .bottom_text {
+    padding: 0px 36px 0px 30px;
+    .text_heading_bottom {
+      color: $body_text_color2;
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 29px;
+    }
+    .text_detai_bottom {
+      margin-top: 21px;
+      color: $darkT_body_text_color2;
+      font-size: $font-size-medium;
+      line-height: 20px;
+    }
+  }
+}
+
+
+.slider-bottom {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 26px 0 0 30px;
+  .slider-number {
+    
+    color: $darkT_help_text_color;
+    font-size: $font-base;
+    line-height: 17px;
+    .stock_predict_number {
+      color: var(--primary-color);
+    }   
+    .stock_fantasy_number{
+      color: var(--primary-color);
+    }
+    .pickem_number{
+      color: var(--primary-color);
+    }
+    .picks_fantasy_number{
+      color: var(--primary-color);
+    } 
+   
+  }
+  .buttons {
+    display: flex;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    .button-prev {
+      background: none;
+      border: none;
+      margin: 0px 34px 5px 0;
+      font-size: 17px;
+      color: var(--primary-color);
+      cursor: pointer;
+    }
+    .button-prev:disabled,
+    .button-prev[disabled] {
+      color: #d7d7d7;
+    }
+    
+    .button-next {
+      border: none;
+      background: none;
+      font-size: 17px;
+      color: var(--primary-color);
+      background-image: url("../img/curve.webp");
+      height: 150px;
+      width: 70.67px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      i {
+        transform: rotate(180deg);
+      }
+    }
+    .button-next:disabled,
+    .button-next[disabled] {
+      color: #d7d7d7;
+    }
+  }
+  .buttons_stock_fantasy {
+    display: flex;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    .button_prev_stock_fantasy {
+      background: none;
+      border: none;
+      margin: 0px 34px 5px 0;
+      font-size: 17px;
+      color: var(--primary-color);
+      cursor: pointer;
+    }
+    .button_prev_stock_fantasy:disabled,
+    .button_prev_stock_fantasy[disabled] {
+      color: #d7d7d7;
+    }
+    .button_next__stock_fantasy {
+      border: none;
+      background: none;
+      font-size: 17px;
+      color: var(--primary-color);
+      background-image: url("../img/curve.webp");
+      height: 150px;
+      width: 70.67px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      i {
+        transform: rotate(180deg);
+      }
+    }
+    .button_next__stock_fantasy:disabled,
+    .button_next__stock_fantasy[disabled] {
+      color: #d7d7d7;
+    }
+  }
+
+  .buttons_pickem {
+    display: flex;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    .button_prev_pickem {
+      background: none;
+      border: none;
+      margin: 0px 34px 5px 0;
+      font-size: 17px;
+      color: var(--primary-color);
+      cursor: pointer;
+    }
+    .button_prev_pickem:disabled,
+    .button_prev_pickem[disabled] {
+      color: #d7d7d7;
+    }
+    .button_next_pickem {
+      border: none;
+      background: none;
+      font-size: 17px;
+      color: var(--primary-color);
+      background-image: url("../img/curve.webp");
+      height: 150px;
+      width: 70.67px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      i {
+        transform: rotate(180deg);
+      }
+    }
+    .button_next_pickem:disabled,
+    .button_next_pickem[disabled] {
+      color: #d7d7d7;
+    }
+  }
+
+  .buttons_picks_fantasy {
+    display: flex;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    .button_prev_picks_fantasy {
+      background: none;
+      border: none;
+      margin: 0px 34px 5px 0;
+      font-size: 17px;
+      color: var(--primary-color);
+      cursor: pointer;
+    }
+    .button_prev_picks_fantasy:disabled,
+    .button_prev_picks_fantasy[disabled] {
+      color: #d7d7d7;
+    }
+    .button_next__picks_fantasy {
+      border: none;
+      background: none;
+      font-size: 17px;
+      color: var(--primary-color);
+      background-image: url("../img/curve.webp");
+      height: 150px;
+      width: 70.67px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      i {
+        transform: rotate(180deg);
+      }
+    }
+    .button_next__picks_fantasy:disabled,
+    .button_next__picks_fantasy[disabled] {
+      color: #d7d7d7;
+    }
+  }
+
+}
+.bottom-text-view {
+  margin: 47px 0 20px 30px;
+  color: $darkT_help_text_color;
+  font-size: $font-size-small;
+  line-height: 14px;
+  span {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}
+
+
+
+.ui-htwop-modal{  
+  margin: 0;
+  height: 100%;
+  background-color: $white;
+  .modal-content{
+    border-radius: 0;
+  }
+  .modal-body{
+    padding: 0;
+      .c-view{
+          position: relative;
+          padding-bottom: 30px;
+          &::before{
+              content: "";
+              display: block;
+              position: absolute;
+              top: 0;
+              right: 0;
+              left: 0;
+              background: url("../img/howtoplay-bg@2x.webp") no-repeat;
+              background-size: 100% 100%;
+              height: 241px;
+         }
+     }
+     .modal-close{
+      color: $white;
+      top: 20px;
+      right: 20px;
+      left: auto;
+      z-index: 2;
+      font-size: 14px;
+      transform: none;
+     }
+ }
+  .how_to_play_view {
+      .How_header_text {
+        color: $primary_text_color;
+        font-weight: 700;
+        padding-bottom: 20px;
+     }
+      .How_play_img {
+          margin: 20px 0px;
+          @media (max-width:$window_width){
+            margin-bottom: 0;
+          }
+          img {
+            @media (max-width:1299px){
+              height: 350px;
+         }
+              @media (max-width:$window_width){
+                  height: auto;
+                  width: 100%;
+                  max-height: 90%;
+             }
+         }
+     }
+      .bottom_text {
+          padding: 0px 36px 0px 30px;
+          .text_heading_bottom {
+              color: var(--primary-color);
+              font-weight: 800;
+              position: relative;
+              &::before{
+                  content: "";
+                  display: block;
+                  position: absolute;
+                  left: -30px;
+                  height: 29px;
+                  width: 220px;
+                  z-index: -1;
+                  top: 1px;
+                  background: linear-gradient(270deg, $darkT_view_bg_color2, var(--primary-color));
+                  opacity: 0.15;
+             }
+         }
+          .text_detai_bottom {
+              margin-top: 15px;
+         }
+     }
+ }
+  .htwoplay-slider-bttm {
+      margin: 26px 0 0 0px;
+      border-top: 1px solid var(--primary-color);
+      background-color: rgba(var(--primary-color), .08);
+      border-bottom: 1px solid var(--primary-color);
+      height: 30px;
+      padding: 5px 16px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      .slider-number {
+          color: var(--primary-color);
+          font-weight: 500;
+          .htwoplay-number{
+            color: $body_text_color2;
+            font-size: $font-size-h4;
+          }
+     }
+      .buttons {
+          .button-prev {
+              background: none;
+              margin: 0px 34px 5px 0;
+              font-size: 17px;
+              color: var(--primary-color);
+         }
+     }
+      .htwoplay-buttons-group {
+        display: flex;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        button{
+          border: none;
+          cursor: pointer;
+          background: transparent;
+          line-height: 1;
+        }
+          .htp-button-prev {
+              margin: 0;
+              font-size: 10px;
+              color: var(--primary-color);
+              min-width: 50px;
+              height: 28px;
+         }
+          .htp-button-prev:disabled, 
+          .htp-button-prev[disabled] {
+              color: $help_text_color;
+         }
+          .htp-button-next {
+              background-color: var(--primary-color);
+              background-image: none;
+              color: var(--secondary-color);
+              position: relative;
+              min-width: 40px;
+              margin-left: 10px;
+              &::before{
+                  content: "";
+                  width: 0px;
+                  height: 0px;
+                  border-style: solid;
+                  border-width: 0 0 28px 10px;
+                  border-color: transparent transparent var(--primary-color) transparent;
+                  transform: rotate(0deg);
+                  position: absolute;
+                  left: -10px;
+                  top: 0;
+                  bottom: 0;
+             }
+              i {
+                display: block;
+                font-size: 10px;
+                transform: rotate(180deg);
+             }
+         }
+     }
+ }
+  .bottom-text-view {
+      margin: 16px 16px 0 16px;
+ }
+ &.moduleft-modal{
+  max-width: $window_width;
+ }
+ &.responsive-modal {
+    @include desktop-styles {
+      max-width: 450px;
+      margin: 4rem auto;
+      height: calc(100% - 8rem);
+      border-radius: 40px;
+      background-color: $white;
+      .modal-content{
+        border-radius: 40px;
+      }
+    }
+  }
+}
+.moduleft-modal{
+  &.fade {
+    &.modal-backdrop{
+      max-width: $window-width;
+    }
+  }
+  .moduleft-modal {
+    max-width: $window-width;
+  }
+}

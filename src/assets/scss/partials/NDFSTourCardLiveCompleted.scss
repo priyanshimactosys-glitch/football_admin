@@ -1,0 +1,252 @@
+.lobby-match-slider .desktop-mobile-card {
+  margin: 0;
+}
+
+.lobby-match-slider .slick-slide {
+  margin: 0 !important;
+  padding-left: 15px !important;
+  @include desktop-styles {
+    padding-left: 0 !important;
+  }
+}
+
+
+
+.desktop-mobile-card{
+  @media (max-width:$window_width){
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+  &.is-slider{
+    .lobby-tour-sec{
+      padding: 0 0;
+    }   
+  }
+    &.is_responsive{
+        @include desktop-styles {
+            .lobby-tour-sec{
+                padding: 0px 0 0;
+                .top-section-heading{
+                    display: none;
+                }
+            }
+        }
+    }
+}
+.PTCard-desktop-Upcoming {
+  .countdown-timer-section{
+    // color: $danger;
+  }
+  display: block;  
+  margin: 0 0 20px 0;
+  padding: 0 20px 0 0;
+  @media (max-width : 550px) {
+    padding: 0; 
+  }
+    .dfs-tournament-crd-main {
+      background: $white url("../img/tournament-card-bg.webp") no-repeat;
+      background-size: 100% 100%;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.05);
+      border-radius: 15px;
+      margin-bottom: 15px;
+      flex-direction: row;   
+      &.pined-tour{
+       margin-top: 20px;
+      }
+      &.mobile-view{
+        flex-direction: column;
+      }
+      .dfs-tournament-crd-main-row {
+       display: flex;
+       flex-direction: row;
+       justify-content: space-between;
+       width: 100%;
+      }
+      @include desktop-styles-class{
+        height: 60px;
+        padding: 0px 20px;
+        &.lobby-matches{
+           margin-bottom: 30px;
+        }
+      
+      }
+      cursor: pointer;
+      &.dm-lobby-single-tour{
+        width: 100%;
+          width: auto;
+          margin-left: 15px;
+          margin-right: 20px;
+          @include desktop-styles-class{
+            width: 65%;
+            margin-top: 0px;
+            margin-left: 0px;
+          }
+      }
+        &.dm-lobby{
+          width: 100%;
+          width: auto;
+          @include desktop-styles-class{
+            width: 65%;
+            margin-top: 10px;
+          }
+        }
+      
+      @media (max-width:$breakpoint-large-down){
+        background-image: url("../img/tournament-card-bg-mob.webp");
+        padding: 10px 17px;
+        margin-bottom: 10px;
+        align-items: flex-start;
+        margin: 0 20px 0 0;
+        border-radius: 10px;
+      }
+      @media (max-width:$window_width){
+        margin: 0;
+        border: solid 1px #DFDFDF;
+      }
+    }
+    .dfs-lft-part {
+      color: $light_color_gray;
+      .dfs-teatured-view {
+        display: flex;
+        align-items: center;
+        font-weight: 700;
+        .countdown-timer-section{
+          color: #EB4A3C;
+          margin-left: 0;
+        }
+      }
+      .frd-txt {
+        margin-right: 5px;
+        font-size: 10px;
+        text-transform: uppercase;
+        color: #5C5C5C;
+        font-size: $font-size-xsmall;
+        
+      }
+      .hg-sec {
+        font-size: 10px;
+      }
+      .countdown-timer-section {
+        margin-left: 10px;
+        font-size: 12px;
+        strong{
+          font-weight: 700;
+        }
+      }
+      .tag-sec.live {
+        font-size: 10px;
+        text-transform: uppercase;
+        color: #d23732;
+        letter-spacing: .2px;
+        .live-ic {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background-color: #d23732;
+          display: inline-block;
+          vertical-align: middle;
+          line-height: 1;
+          position: relative;
+          margin-right: 5px;
+                    
+        }
+      }
+    }
+    .dfs-heading-midgrp {
+      display: flex;
+      align-items: center;
+      @media (max-width:$breakpoint-large-down){
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .league-name-view {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+      h2 {
+        font-weight: 500;
+        color: $body_text_color2;
+        font-family: $font-trim-medium;
+        font-size: $font-base;
+        @include desktop-styles-class{
+          font-size: $font-size-h3;
+          width: auto;
+          max-width: 450px;
+        }
+        margin: 0;
+        width:250px;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+      }
+    }
+    .time-text {
+      position: relative;   
+      text-transform: uppercase;
+      color: $light_color_gray;   
+      display: flex;
+      align-items: center;    
+      // margin-top: 5px;  
+      @media (max-width:$window_width){
+        margin-top: 4px;
+      }
+      &::before {
+        content: "";
+        margin-left: 15px;
+        border-left: solid 1px $body_text_color2;
+        display: inline-block;
+        padding-left: 15px;
+        height: 13px;
+        @media (max-width:$breakpoint-large-down){
+            display: none;
+        }
+      }
+    }
+
+    .rgt-bx-crd {
+      display: flex;
+      font-size: $font-base;
+      font-weight: 500;
+      color: $body_text_color2;
+      @include desktop-styles-class{
+        font-size: $font-size-h5;
+      }
+      .prize-badge-ic{
+        width: 15px;
+        margin-right: 6px;
+      }
+      .prz-icn {
+        margin-right: 13px;
+        @media (max-width:$breakpoint-large-down){
+          margin-right: 6px;
+        }
+        img {
+          height: 18px;
+          @include desktop-styles-class{
+            height: 27px;
+          }
+        }
+      }
+      .prize-sec {
+        white-space: nowrap;
+        max-width: 200px;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1px;
+        font-size: $font-base;
+        font-family: $font-trim-medium;
+        @include desktop-styles-class{
+          font-size: $font-size-h4;
+        }
+      }
+    }
+}

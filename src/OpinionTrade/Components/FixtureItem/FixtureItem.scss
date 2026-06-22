@@ -1,0 +1,229 @@
+.ot-match-list-container {
+    flex: 0.25;
+    display: flex;
+    flex-direction: column;
+
+    @media (min-width:530px) {
+        overflow: hidden;
+        overflow-x: auto;
+        width: calc(100% - 30px);
+        margin: 0 auto;
+
+    }
+
+    .ot-match-list {
+        width: 100%;
+        padding: 15px 15px;
+        padding-bottom: 15px;
+        padding-top: 10px;
+        background-color: transparent;
+        overflow: hidden;
+        overflow-x: scroll;
+        overflow-y: hidden;
+        display: -webkit-inline-box;
+        flex-direction: row;
+        align-items: center;
+
+        @media (min-width:530px) {
+            padding: 15px 0px !important;
+            &::-webkit-scrollbar {
+                width: 5px;
+                height: 5px;
+            }
+
+            &::-webkit-scrollbar-track {
+                background: $app_text_color;
+                border-radius: 10px;
+            }
+
+            &::-webkit-scrollbar-thumb {
+                background: #c0bbbb;
+                border-radius: 10px;
+            }
+
+            &::-webkit-scrollbar-thumb:hover {
+                background: #555;
+            }
+        }
+
+        &.contains-scroll-disable {
+            &::-webkit-scrollbar {
+                width: 0px;
+                background: transparent;
+                display: none;
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+        }
+
+        .active-view {
+            border: 1px solid var(--primary-color) !important;
+        }
+
+        .ot-fixture-team {
+            position: relative;
+            display: flex;
+            width: 180px;
+            height: 70px;
+            background-color: $white;
+            margin-right: 8px;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 10px;
+            padding-right: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: 1px solid transparent;
+            box-shadow: 0 2px 0 0 #ededed;
+            &.mr-0 {
+                margin-right: 0px !important;
+            }
+            &.event-s {
+                flex-direction: column;
+                cursor: unset;
+            }
+
+            @media (min-width:530px) {
+                min-width: 158px;
+            }
+
+            .pinned-fixture {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 15px;
+                height: 15px;
+            }
+
+            .view-tag {
+                color: $white;
+                font-size: 8px;
+                font-weight: 500;
+                text-align: center;
+                text-transform: uppercase;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .team-flag-view {
+                display: flex;
+                position: relative;
+
+                // flex-direction: column;
+                // align-items: center;
+                // justify-content: center;
+                img {
+                    width: 48px;
+                    height: 48px;
+                    border-radius: 50%;
+                }
+
+                .rt-img {
+                    margin-left: -10px;
+                }
+
+                .live-tag-container {
+                    position: absolute;
+                    top: -3px;
+                    width: 32px;
+                    height: 14px;
+                    left: calc(50% - 16px);
+                    border-radius: 4px;
+                    background-color: $opponent_color;
+                    border: 2px solid rgba(255, 255, 255, 1);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    
+                    .view-tag{
+                        margin-top: 2px;
+                    }
+                }
+            }
+
+            .title-subCategories {
+                display: flex;
+                flex-direction: column;
+                gap: 2px;
+                align-items: flex-start;
+
+                .title {
+                    font-weight: 400;
+                    color: #999999;
+                    text-align: left;
+                    font-size: 12px;
+                }
+
+                .desc {
+                    font-weight: 500;
+                    color: #333333;
+                    text-align: left;
+                    font-size: 14px;
+                    max-width: 92px;
+                    overflow: hidden;
+                    white-space: nowrap;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 2;
+                    -webkit-box-orient: vertical;
+                }
+            }
+
+            .title-match-vs {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                margin-left: 5px;
+                padding-right: 5px;
+                overflow: hidden;
+                // margin-right: 15px;
+
+                .txt-title {
+                    color: #333333;
+                    // font-family: $font-roboto;
+                    font-weight: 700;
+                    font-size: $font-base;
+                    text-align: left;
+                    white-space:nowrap;
+
+                    @include media-breakpoint-down(md) {
+                        img {
+                            width: 30px;
+                            margin-right: 10px;
+                            border-radius: 4px;
+                        }
+                    }
+                }
+
+                .text-schedule-date {
+                    color: #999999;
+                    // font-family: $font-roboto;
+                    font-size: 10px;
+                    text-align: center;
+                    text-transform: uppercase;
+                    position: absolute;
+                    top: -7px;
+                    right: 9px;
+                    background: $alert_danger_color;
+                    //width: 32%;
+                    width: 30px;
+                    border-radius: 4px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                     span{
+                        margin-top: 2px;
+                    }
+                }
+            }
+        }
+
+        // .ot-fixture-team:hover {
+        //     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        // }
+    }
+
+
+}

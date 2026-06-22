@@ -1,0 +1,2973 @@
+.web-container.web-container-fixed.dfs-tour-container {
+    padding: 10px 0 15px;
+}
+
+.header-trans-fixed-strip {
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: row-reverse;
+
+    a {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--primary-color);
+        text-decoration: underline;
+    }
+}
+
+.tour-listing {
+    padding: 10px 20px 60px 20px;
+
+    .dfs-tcard {
+        margin-bottom: 20px;
+
+        .icon-bonus {
+            position: relative;
+            top: -1.5px;
+            font-size: 15px;
+        }
+    }
+}
+
+.dfs-tcard {
+    border-radius: 10px;
+    background-color: $white;
+    border-radius: 10px;
+    padding: 0;
+    position: relative;
+    cursor: pointer;
+
+    .first-part-tournament {
+        padding: 30px 20px;
+        min-height: 148px;
+        border-radius: 10px 10px 0 0;
+        display: flex;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+
+        .ellipse-view {
+            display: block;
+            // overflow: visible;
+            // text-overflow: unset;
+            font-weight: 700;
+            // font-size: unset;
+            margin: 0;
+            max-width: 264px;
+            max-height: 78px;
+            overflow: hidden;
+            -webkit-line-clamp: 2;
+            font-family: $font-trim-bold;
+        }
+    }
+
+    .second-part-tournament {
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 118px;
+        &.second-part-tournament-weekly{
+        padding: 0 20px 20px;
+        min-height: 100px;
+    }
+
+        .second-part-left {
+            padding-right: 10px;
+
+            .prize-sec {
+                @media (max-width : "767px") {
+                    max-width: 165px;
+                }
+            }
+
+            .league-name-view {
+                max-width: 345px;
+                margin: 5px 0;
+
+                @media (max-width : "767px") {
+                    max-width: 165px;
+                }
+            }
+        }
+    }
+
+    &:nth-child(4n+1) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg1@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+    }
+
+    &:nth-child(4n+2) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg2@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    &:nth-child(4n+3) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg3@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    &:nth-child(4n+4) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg4@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    .tour-card-img-view {
+        img {
+            position: absolute;
+            top: -14px;
+            right: -20px;
+            width: 205px;
+            opacity: 0.4;
+        }
+    }
+
+    .tag-sec {
+        border-radius: 10px;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        padding: 0px 4px;
+        width: auto;
+        max-width: 100%;
+        text-align: center;
+        position: absolute;
+        top: 10px;
+        right: 12px;
+
+        @media (max-width:$window_width) {
+            top: 9px;
+        }
+
+        &.live {
+            background-color: $alert_danger_color;
+            width: 40px;
+
+            span {
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background-color: $white;
+                display: inline-block;
+                vertical-align: middle;
+                line-height: 1;
+                position: relative;
+                top: -0.5px;
+                margin-right: 3px;
+            }
+        }
+
+        &.comp {
+            background-color: $alert_success_color;
+            width: 65px;
+        }
+
+        &.timmer-rgt {
+            background-color: transparent;
+            padding: 0;
+
+            span {
+                font-size: $font-size-small;
+                font-weight: 700;
+                color: $white;
+                letter-spacing: -0.12px;
+
+                span {
+                    margin: 0 4px;
+                }
+            }
+        }
+    }
+
+    h2 {
+        @include customFontFamily($font-roboto, 30);
+        font-weight: 800;
+        color: $white;
+    }
+
+    .ellipse-view {
+        white-space: nowrap;
+        display: inline-block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .two-lines-view {
+        -webkit-line-clamp: 2;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        white-space: normal;
+    }
+
+    .time-text {
+        margin-top: 8px;
+        font-size: $font-base;
+        font-weight: 500;
+        color: var(--primary-color);
+        text-transform: uppercase;
+
+        i {
+            margin-right: 4px;
+            vertical-align: -1px;
+        }
+    }
+
+    .prize-sec {
+        color: $gray-900;
+        font-weight: 700;
+        font-size: 20px;
+        width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-transform: capitalize;
+
+        &.won-prize {
+            color: $props_more_color;
+        }
+    }
+
+    .league-name-view {
+        font-weight: 500;
+        font-size: $font-size-small;
+        line-height: 1.2;
+        color: $gray-675;
+    }
+
+    .dot {
+        height: 4px;
+        width: 4px;
+        background-color: $black;
+        border-radius: 50px;
+        display: inline-block;
+        vertical-align: middle;
+        margin: 0 4px 0 8px;
+    }
+
+    .tour-img {
+        margin-top: 0;
+        padding: 0 20px 20px 20px;
+
+        img {
+            height: auto;
+            width: 100%;
+        }
+    }
+
+    .dfs-view-card {
+        position: relative;
+
+        .league-name-view {
+            white-space: normal;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            display: block;
+            max-width: 165px;
+            @include desktop-styles {
+                    max-width: 165px;
+                }
+        }
+    }
+
+    .tour-user-rank {
+        .hg-sec {
+            background-color: #edeeef;
+            border-radius: 10px;
+            padding: 4px;
+            color: $body_text_color2;
+            width: 110px;
+            height: 60px;
+            text-align: center;
+            border: solid 2px transparent;
+
+            &.rankfirst {
+                border-color: $props_more_color;
+                position: relative;
+
+                p {
+                    color: $props_more_color;
+                }
+
+                i {
+                    position: absolute;
+                    top: 2px;
+                    left: 10px;
+
+                    img {
+                        width: 14px;
+                    }
+                }
+            }
+
+            .countdown-timer-section {
+                min-height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                span {
+                    font-size: $font-size-medium;
+                    font-weight: 700;
+                    color: $alert_danger_color;
+                    text-align: center;
+
+                    span {
+                        margin: 0 4px;
+                    }
+                }
+            }
+
+            p {
+                font-weight: 700;
+                color: $gray-900;
+                margin: 0;
+                font-size: $font-size-h5;
+            }
+
+            span {
+                line-height: 1;
+                font-size: $font-size-h6;
+                color: $gray-675;
+            }
+        }
+    }
+}
+
+.lobby-tour-sec {
+    padding: 0px 0px;
+
+    &.lobby-matches {
+        padding: 10px 24px 0;
+    }
+}
+
+.dfs-detail-wrap {
+    .dfs-dtl-inn-sec {
+        .banner-sec {
+            padding-bottom: 15px;
+            padding-top: 20px;
+
+            .bann-item {
+                padding: 0 5px;
+
+                &.single-ban {
+                    width: 90%;
+                    margin: 20px auto 0;
+                }
+
+                .bann-inn {
+                    background-color: #020202;
+                    border-radius: 6px;
+                    overflow: hidden;
+
+                    img {
+                        max-width: 100%;
+                        max-height: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    .league-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: $body_text_color;
+        font-size: $font-base;
+        font-weight: 700;
+        text-transform: uppercase;
+        padding: 10px 20px 0;
+
+        .schd {
+            color: $body_text_color2;
+            font-size: 11px;
+            font-weight: 500;
+            text-align: right;
+        }
+
+        &.txt-tour-nm {
+            padding-top: 0;
+
+            .head-bg-strip {
+                span {
+                    position: relative;
+                    z-index: 1;
+                }
+            }
+        }
+    }
+
+    .more-tour-info {
+        background-color: $white;
+        border-radius: 10px;
+        margin: 10px 20px;
+        position: relative;
+
+        &:before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            border-radius: 50%;
+            background-color: #F2F2F2;
+            width: 22px;
+            height: 22px;
+            top: 82px;
+        }
+
+        &:after {
+            content: '';
+            position: absolute;
+            right: -10px;
+            border-radius: 50%;
+            background-color: #F2F2F2;
+            width: 22px;
+            height: 22px;
+            top: 82px;
+        }
+    }
+
+    .LB-top {
+        padding: 0 !important;
+        height: 94px !important;
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+    .top-sec {
+        display: flex;
+        justify-content: space-around;
+        padding: 15px 25px;
+        border-bottom: 1px dashed #E1E1E1;
+        align-items: center;
+
+        .img-sec {
+            width: 20%;
+            text-align: center;
+
+            img {
+                height: 62px;
+            }
+        }
+
+        .txt-sec {
+            width: 80%;
+            padding-left: 15px;
+
+            @media screen and (max-width:550px) {
+                padding-left: 25px;
+            }
+        }
+
+        .winn-txt {
+            font-size: $font-base;
+            color: $black;
+            line-height: 1;
+            font-weight: 500;
+
+            .icon-bonus {
+                vertical-align: -1px;
+            }
+        }
+
+        p {
+            margin: 3px 0 0 0;
+            font-size: 12px;
+            color: $body_text_color2;
+            line-height: 1.2;
+        }
+    }
+
+    .btm-sec {
+        padding: 15px 25px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+
+        .rank-txt {
+            .icon-trophy {
+                position: relative;
+                top: -1px;
+                margin-right: 2px;
+            }
+        }
+
+        .graphic-sec {
+            img {
+                height: 20px;
+                margin-right: 8px;
+            }
+
+            i {
+                font-size: 17px;
+                margin-right: 15px;
+                color: var(--primary-color);
+            }
+        }
+
+        .val {
+            font-size: 24px;
+            font-weight: 700;
+            color: $body_text_color2;
+            line-height: 1;
+        }
+
+        .lbl {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            line-height: 1;
+            padding-top: 2px;
+        }
+
+        .info {
+            display: flex;
+            align-items: center;
+            width: 33.33%;
+            cursor: pointer;
+        }
+
+        .rank-sec {
+            justify-content: start;
+
+            .lbl {
+                font-size: 11px;
+                color: $help_text_color;
+                text-transform: capitalize;
+                line-height: 1;
+                padding-top: 0;
+            }
+        }
+    }
+
+    .link-tab {
+        padding: 10px 20px 0px;
+
+        ul {
+            li {
+                width: 33.33%;
+            }
+        }
+    }
+
+    .tab-content {
+        padding: 20px 20px 0;
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+    }
+}
+
+.link-tab {
+    ul {
+        li {
+            text-align: center;
+
+            a {
+                color: $help_text_color;
+                width: 100%;
+                @include customFontFamily($font-roboto);
+                font-weight: 700;
+                text-transform: uppercase;
+                padding: 6px 4px;
+            }
+
+            &.active {
+                a {
+                    color: var(--primary-color);
+                    position: relative;
+
+                    &:after {
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                        margin: 0 auto;
+                        height: 3px;
+                        width: 34px;
+                        background: var(--primary-color);
+                        border-radius: 1.5px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.tp-btn-sec {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+
+    .my-lobby-dfs-tabs,
+    .contest-action {
+        padding: 0 5px;
+
+        @media (max-width: 550px) {
+            min-width: 10px;
+        }
+    }
+
+    .my-lobby-dfs-tabs .btn,
+    .contest-action.single-btn-contest-action .btn {
+        min-width: 200px;
+        font-size: 12px;
+        padding: 8px;
+
+        @media (max-width: 550px) {
+            min-width: 164px;
+        }
+    }
+}
+
+.tour-detail-modal.modal-dialog {
+    height: 100%;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 0;
+
+    @include desktop-styles {
+        height: calc(100vh - 180px);
+    }
+
+    .modal-content {
+        height: 100%;
+        width: 100%;
+        border-radius: 0;
+
+       @media (min-width: 1441px) and (max-width: 1600px) {
+            height: calc(100vh - 180px);
+        }
+    }
+
+    .modal-header {
+        padding: 13px;
+        text-align: center;
+        border-bottom: none;
+        position: relative;
+
+        .mdl-close {
+            position: absolute;
+            right: 20px;
+            top: 45%;
+            transform: translateY(-50%);
+            cursor: pointer;
+        }
+
+        h2 {
+            color: $primary_text_color;
+
+            @include customFontFamily($font-roboto, $line-height: 1);
+            font-weight: 700;
+            margin: 0 auto 3px;
+            max-width: 70%;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        p {
+            color: $help_text_color;
+            font-size: 10px;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1;
+        }
+    }
+
+    .modal-body {
+        padding: 0;
+    }
+
+    .link-tab {
+        border-bottom: 1px solid #F2F2F2;
+
+        ul {
+            justify-content: space-evenly;
+
+            li {
+                width: auto;
+
+                a {
+                    display: inline-block;
+                    height: 100%;
+                    padding: 10px 4px;
+                }
+
+                &.active {
+                    a {
+                        &:after {
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .sec-header-btn {
+        text-align: center;
+        margin: 0 0 15px 0;
+
+        span {
+            width: 160px;
+            border-radius: 15px;
+            display: inline-block;
+            margin: 0 auto;
+            padding: 3px 5px 3px;
+            position: relative;
+            font-size: $font-size-medium;
+            background-color: $white;
+
+            color: $primary_text_color;
+            text-transform: uppercase;
+
+            @media (max-width:$window_width) {
+                font-size: $font-base;
+            }
+        }
+
+        position: relative;
+
+        &:before {
+            content: '';
+            height: 1px;
+            width: 100%;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 0;
+            background-color: #F2F2F2;
+            position: absolute;
+        }
+    }
+
+    .prize-table {
+        width: 100%;
+
+        td {
+            width: 70%;
+            font-size: 16px;
+            color: $primary_text_color;
+            padding: 15px;
+            border: none;
+            vertical-align: middle;
+            line-height: 1;
+
+            &:first-child {
+                padding-left: 30px;
+            }
+
+            &.text-bold {
+                font-weight: 700;
+                text-align: left;
+                width: 30%;
+
+                @media (max-width:$window_width) {
+                    text-align: right;
+                }
+            }
+
+            .contest-prizes {
+                font-weight: 700;
+                color: $primary_text_color;
+                line-height: 1;
+                display: inline-flex;
+
+                .bonus-txt {
+                    margin-right: 2px;
+                }
+
+                img {
+                    margin-top: 0px;
+                    width: 14px;
+                    height: 14px;
+                    position: relative;
+                    top: 1px;
+                    margin-right: 4px;
+                }
+
+                i {
+                    font-size: 14px;
+                    position: relative;
+                    top: -1px;
+                    margin-right: 1px;
+                }
+
+                .curr {
+                    margin-right: 2px;
+                }
+            }
+
+            &.trn-num-col {
+                width: auto;
+                padding-left: 30px;
+            }
+
+            &.trn-prize-col {
+                width: 75%;
+                text-align: right;
+                padding-right: 30px;
+            }
+        }
+    }
+
+    .tr-fix-list {
+        padding: 18px;
+    }
+
+    .tour-extra-info {
+        padding: 10px 10px 6px 10px;
+        border: 1px solid #FFC600;
+        border-radius: 10px;
+        background-color: $white;
+        color: $help_text_color;
+        font-size: $font-base;
+        width: calc(100% - 40px);
+        margin: 0 auto;
+        line-height: 1.2;
+    }
+
+    .fix-card {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 20px 15px;
+
+        &.is_tour_game {
+            border: 1px solid $app_text_color;
+            border-radius: 8px;
+            padding: 15px;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-top: 15px;
+
+            .fxtitle {
+                font-size: 14px;
+                font-weight: 500;
+                color: $body_text_color2;
+                line-height: 1.2;
+            }
+
+            .fxdate {
+                .dt-tm {
+                    font-size: 12px;
+                    color: $help_text_color;
+                }
+
+                .comp {
+                    font-size: 12px;
+                }
+            }
+
+            .fix-cardright {
+                min-width: 70px;
+                max-width: 70px;
+                padding-left: 15px;
+            }
+        }
+
+        .left-sec,
+        .right-sec {
+            display: flex;
+            align-items: center;
+            width: 30%;
+
+            img {
+                width: 40px;
+                height: 40px;
+                border-radius: 50px;
+            }
+
+            .tm-nm {
+                @include customFontFamily($font-roboto, 16);
+                font-weight: 700;
+                text-transform: uppercase;
+                color: $body_text_color2;
+            }
+        }
+
+        .left-sec {
+            img {
+                margin-right: 10px;
+            }
+
+            justify-content: start;
+        }
+
+        .right-sec {
+            img {
+                margin-left: 10px;
+            }
+
+            justify-content: end;
+        }
+
+        .comp {
+            font-size: 10px;
+            color: $alert_success_color;
+            font-weight: 700;
+            text-transform: uppercase;
+            line-height: 1;
+            margin-bottom: 5px;
+        }
+
+        .live {
+            font-size: 10px;
+            color: $alert_danger_color;
+            font-weight: 700;
+            text-transform: uppercase;
+            line-height: 1;
+            margin-bottom: 3px;
+        }
+
+        .dt-tm {
+            font-size: 10px;
+            color: $body_text_color2;
+        }
+
+        .center-sec {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 40%;
+            text-align: center;
+            justify-content: center;
+        }
+    }
+
+    .tour-rules {
+        padding: 20px 40px 20px;
+
+        @media (max-width:$window_width) {
+            padding: 20px 20px 20px;
+        }
+
+        h2 {
+            padding: 10px 0 7px;
+            font-size: $font-base;
+            font-weight: 700;
+            color: $body_text_color2;
+            margin: 0;
+            line-height: 1;
+        }
+
+        p {
+            font-size: $font-base;
+            color: $body_text_color;
+            line-height: 1.4;
+            margin: 0;
+            padding-bottom: 5px;
+        }
+    }
+
+    .banner-sec {
+        padding-top: 18px;
+
+        .bann-item {
+            padding: 0 5px;
+
+            &.single-ban {
+                width: 90%;
+                margin: 0 auto;
+            }
+
+            .bann-inn {
+                background-color: #020202;
+                border-radius: 6px;
+                overflow: hidden;
+                width: calc(100% - 40px);
+                margin: 0 20px;
+
+                img {
+                    max-width: 100%;
+                    max-height: 100%;
+                }
+            }
+        }
+    }
+
+    .tab-content {
+        max-height: calc(100vh - 95px);
+        overflow-y: auto;
+    }
+
+    .leaderboard-new-wrap {
+        // height: calc(100vh - 95px);
+        // min-height: calc(100vh - 95px);
+        overflow: auto;
+        height: auto;
+        background-color: $white;
+    }
+}
+
+.dfs-tour-rules-scoring {
+    .header-circular-modal.modal-dialog .modal-body.static-page .rules-txt-sc {
+        padding: 10px 20px 20px;
+
+        h2 {
+            font-size: 14px;
+            font-weight: 700;
+            margin: 10px 0 5px 0;
+            text-transform: none;
+            text-align: left;
+            color: $body_text_color2;
+        }
+
+        p {
+            font-size: 14px;
+            margin: 0 0 5px 0;
+            max-width: 100%;
+            text-align: left;
+            font-family: $body_text_color;
+
+            &.txt-bold {
+                font-weight: 500;
+            }
+        }
+    }
+}
+
+.zIndx1050 {
+    z-index: 1050;
+}
+
+.center-modal .modal-dialog.tour-fix-detail-modal {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    border-radius: 0;
+
+    .modal-content {
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        border-radius: 0;
+    }
+
+    .usr-nm {
+        font-size: $font-base;
+        color: $body_text_color2;
+        font-weight: 700;
+        color: var(--secondary-color);
+    }
+
+    .modal-header {
+        border-bottom-color: var(--primary-color);
+        text-align: center;
+        background-color: var(--primary-color);
+        border-radius: 0;
+        padding: 8px;
+    }
+
+    .match-count {
+        font-size: 12px;
+        color: var(--secondary-color);
+    }
+
+    .mdl-close {
+        position: absolute;
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+
+        .icon-close {
+            color: var(--secondary-color);
+        }
+    }
+
+    .modal-body {
+        padding: 0;
+    }
+
+    .fix-list-wrap {
+        max-height: calc(100vh - 104px);
+        overflow-y: auto;
+
+
+        .wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            border-bottom: 1px solid #F2F2F2;
+
+            .match-nm {
+                font-size: 16px;
+                color: $black;
+                font-weight: 700;
+                line-height: 1;
+                margin-bottom: 5px;
+            }
+
+            .match-btm {
+                font-size: 12px;
+                color: $help_text_color;
+            }
+
+            .right-sec {
+                width: 35%;
+                border-left: 1px dashed #F2F2F2;
+                text-align: center;
+                font-size: 12px;
+                color: $help_text_color;
+
+                .usr-score {
+                    color: var(--primary-color);
+                    font-size: 18px;
+                    font-weight: 700;
+                    display: block;
+                }
+            }
+        }
+    }
+
+    .btm-total-score {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        max-width: 550px;
+        width: 100%;
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        font-size: 14px;
+        line-height: 1;
+        font-weight: 700;
+        padding: 15px;
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+    .field-view-cross-button-container {
+        .icon-close {
+            color: var(--secondary-color);
+        }
+    }
+}
+
+.dfs-dtl-inn-sec {
+    .fixture-card-wrapper .match-timing.h-match-timing .live-text:after {
+        content: "";
+        position: absolute;
+        left: -8px;
+        top: 50%;
+        height: 5px;
+        width: 5px;
+        border-radius: 100%;
+        background: #eb4a3c;
+        transform: translateY(-50%);
+    }
+}
+
+.dfs-tournament-container {
+    background-color: var(--primary-color);
+    height: 37px;
+    max-width: 550px;
+    width: 100%;
+    position: fixed;
+    z-index: 5;
+
+    .nav {
+        padding-top: 10px;
+        justify-content: space-evenly;
+    }
+
+    ul li a {
+        color: rgba(255, 255, 255, 0.58);
+        font-family: $font-trim-bold;
+        font-weight: 700;
+    }
+
+    ul li.active a {
+        color: $white;
+        position: relative;
+    }
+
+    ul li.active a:after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: 0 auto;
+        height: 3px;
+        width: auto;
+        background: $white;
+    }
+}
+
+.header-fixed-strip-new {
+    padding-top: 50px;
+    height: 70px !important;
+}
+
+.leaderboard-new-wrap-view {
+    max-height: calc(100vh - 126px);
+    overflow: auto;
+    margin-top: 0;
+    background-color: $white;
+}
+
+.leaderboard-select-view {
+    margin: 60px 20px 20px;
+    position: relative;
+
+    input {
+        padding-left: 40px !important;
+    }
+
+    .icon-view {
+        position: absolute;
+        font-size: $font-size-h4;
+        top: 8px;
+        left: 12px;
+        color: #919191;
+
+        @media (max-width: "550px") {
+            top: 14px;
+        }
+    }
+
+    .css-bg1rzq-control {
+        min-height: 44px;
+        border-radius: 5px;
+        background-color: $white;
+        border-color: #CECECE;
+    }
+
+    .css-bgvzuu-indicatorSeparator {
+        display: none;
+    }
+
+    .css-dvua67-singleValue {
+        color: $body_text_color2;
+        margin-left: 40px;
+        @include customFontFamily($font-roboto, $size: 16);
+        font-weight: 700;
+    }
+
+    .css-fk865s-option {
+        color: $body_text_color2;
+    }
+
+    .css-xo7z33-option {
+        background-color: var(--primary-color);
+        color: var(--secondary-color);
+        font-weight: 700;
+    }
+
+    .css-1szy77t-control {
+        border-color: var(--primary-color);
+        box-shadow: none;
+        min-height: 44px;
+    }
+
+    .updated-live-com-view {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 13px;
+
+        .updated-till-text {
+            color: $help_text_color;
+            font-size: $font-size-small;
+        }
+
+        .live-comp-view {
+
+            .tag-sec {
+                color: $white;
+                font-weight: 700;
+                font-size: 10px;
+                text-transform: uppercase;
+            }
+
+            .comp {
+                background-color: #A5A5A5;
+                border-radius: 6px;
+                padding: 0px 3px;
+            }
+
+            .live {
+                background-color: red;
+                border-radius: 6px;
+                padding: 0px 3px;
+                display: flex;
+                align-items: center;
+
+                .dot {
+                    height: 4.8px;
+                    width: 4.8px;
+                    background-color: $white;
+                    border-radius: 100%;
+                    position: relative;
+                    margin-right: 4px;
+                }
+            }
+        }
+    }
+}
+
+.leaderboard-new-wrap-view {
+    .contest-prizes {
+        color: $quiz-semi-black;
+    }
+
+    .score-card .top-three-user .top-user-detail .user-name {
+        font-weight: 700;
+    }
+
+    .score-card .top-three-user .top-user-detail .won-amt {
+        font-size: $font-size-medium;
+        color: $quiz-semi-black;
+        font-weight: 700;
+    }
+
+    .score-card .top-three-user .top-user-detail .team-name {
+        font-size: $font-size-small;
+    }
+
+    .user-list-wrap tbody tr td.rank-td {
+        font-weight: 700;
+    }
+
+    .user-list-wrap tbody tr td.user-name-td {
+        font-weight: 700;
+        font-size: $font-base;
+    }
+
+    .user-list-wrap tbody tr td.prize-td {
+        font-weight: 700;
+        color: $quiz-semi-black;
+    }
+}
+
+.jacport-img-view {
+    display: flex;
+    justify-content: center;
+
+    img {
+        width: 174px;
+        height: 104px;
+    }
+}
+
+.tour-detail-view .modal-dialog .prize-table td {
+    padding: 0 !important;
+}
+
+.all-completed-view {
+    position: fixed;
+    padding: 20px;
+    bottom: 10px;
+    max-width: 550px;
+    width: 100%;
+
+
+    .completed-text {
+        box-sizing: border-box;
+        font-weight: 700;
+        font-size: $font-size-small;
+        text-transform: uppercase;
+        border-radius: 22px;
+        background-color: var(--secondary-color);
+        color: var(--primary-color);
+        border: solid 1px var(--primary-color);
+        text-align: center;
+        padding: 7px;
+        cursor: pointer;
+        animation: shadow-pulse 1.5s infinite;
+
+        @keyframes shadow-pulse {
+            0% {
+                box-shadow: 0 0 0 0px rgba(0, 0, 0, 0.5);
+            }
+
+            100% {
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            }
+        }
+    }
+}
+
+.new-comp-fix-list {
+    @media (max-width:$window_width) {
+        padding: 10px 20px 0;
+    }
+
+    ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0 20px;
+    }
+
+}
+
+.header-fixed-new {
+    margin-top: 40px !important;
+}
+
+.leaderboard-new-wrap-view.no-data-lbd {
+    margin-top: 37px;
+    min-height: calc(100vh - 93px);
+}
+
+.dfs-tcard-new {
+    min-height: 266px;
+}
+
+.prize-text-attain-view {
+    margin: 15px 35px;
+    font-size: $font-base;
+}
+
+.butto-view-pickem-t {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.second-part-tournament-view {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    .btn-rounded {
+        width: 110px;
+        height: 60px;
+        padding: 11px 6px;
+        margin-top: 0;
+        justify-content: center;
+        vertical-align: middle;
+        font-weight: 500;
+        letter-spacing: 0.3px;
+        border-radius: 5px;
+        background: var(--primary-color);
+        font-size: $font-size-medium;
+
+        &.btn-joined {
+            background: $help_text_color;
+        }
+
+        &.btnwtimg-coin {
+            display: flex;
+            align-items: center;
+        }
+    }
+}
+
+.second-part-tournament-width {
+    color: rgba(255, 255, 255, 0.8);
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    
+}
+
+.New-feature-listing {
+    padding: 20px 20px 0 !important;
+}
+
+.tournament-card-alignments {
+    @include desktop-styles {
+        flex-direction: column !important;
+    }
+
+    // align-items: normal !important;
+    // padding: 18px 20px !important;
+}
+
+.alignment-fix-przs {
+    display: flex !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    align-items: center !important;
+
+    .time-text {
+        margin-top: 0 !important;
+    }
+
+    .prize-sec {
+        max-width: 175px;
+    }
+
+    .league-name-view {
+        margin: 5px 0;
+    }
+}
+
+
+.PTCard-wrap {
+    &:nth-child(4n+1) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg1@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    &:nth-child(4n+2) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg2@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    &:nth-child(4n+3) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg3@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    &:nth-child(4n+4) {
+        .first-part-tournament {
+            background-image: url('../img/tour-card-nbg4@2x.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    }
+}
+
+.live-tour-slider {
+    .slick-slide {
+        &:nth-child(4n+1) {
+            .first-part-tournament {
+                background-image: url('../img/tour-card-nbg1@2x.webp');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+
+        }
+
+        &:nth-child(4n+2) {
+            .first-part-tournament {
+                background-image: url('../img/tour-card-nbg2@2x.webp');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+        }
+
+        &:nth-child(4n+3) {
+            .first-part-tournament {
+                background-image: url('../img/tour-card-nbg3@2x.webp');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+        }
+
+        &:nth-child(4n+4) {
+            .first-part-tournament {
+                background-image: url('../img/tour-card-nbg4@2x.webp');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+        }
+    }
+}
+
+.pickem-tour-container.is_responsive .upcoming-card-row .PTCard-wrap-dfs {
+    flex: 1 1 32.2% !important;
+    max-width: 32.2% !important;
+}
+
+.dfs-tour-container-new {
+    display: unset !important;
+
+    @include desktop-styles {
+        .Upcoming-block {
+            margin-top: 20px !important;
+        }
+    }
+
+    .PTCard-wrap-dfs {
+        flex: unset !important;
+    }
+
+    &.is_responsive {
+        justify-content: center !important;
+
+        .upcoming-card-row {
+            @include desktop-styles {
+                gap: 40px 20px !important;
+            }
+        }
+
+        .dfs-tcard {
+            margin-left: 0px !important;
+        }
+    }
+}
+
+.upcoming-card-row-new {
+    gap: 20px !important;
+    margin-bottom: 75px;
+
+    @include desktop-styles {
+        gap: 40px 20px !important;
+        margin-bottom: 0;
+    }
+}
+
+.dfs-upcoming-main-row-noData {
+    display: flex;
+    justify-content: center !important;
+    margin-top: 10%;
+}
+
+.dfs-upcoming-main-row {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    @media (max-width:$laptop-large) {
+        gap: 20px;
+    }
+
+    @media (max-width:$breakpoint-large-down) {
+        flex-direction: column;
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    @media (max-width:$window_width) {
+        margin-bottom: 80px;
+    }
+}
+
+.dfs-card-view {
+    width: calc(50% - 20px);
+    border-radius: 10px;
+    height: 640px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+
+    @media (max-width:$laptop-large) {
+        height: 550px;
+        width: calc(50% - 10px);
+        min-height: 250px;
+    }
+
+    @media (max-width:$breakpoint-large-down) {
+        width: 100%;
+        height: auto;
+        min-height: 350px;
+    }
+
+    @media (max-width:$window_width) {
+        min-height: inherit;
+    }
+
+    &.dfscard-1 {
+        background-image: url('../img/dfs-tour-card1.webp');
+
+        &.dfscard-bg-none {
+            .dfscard-upper {
+                background-image: url('../img/dfs-tour-card1.webp');
+            }
+        }
+    }
+
+    &.dfscard-2 {
+        background-image: url('../img/dfs-tour-card2.webp');
+
+        &.dfscard-bg-none {
+            .dfscard-upper {
+                background-image: url('../img/dfs-tour-card2.webp');
+            }
+        }
+    }
+
+    &.dfscard-3 {
+        background-image: url('../img/dfs-tour-card3.webp');
+
+        &.dfscard-bg-none {
+            .dfscard-upper {
+                background-image: url('../img/dfs-tour-card3.webp');
+            }
+        }
+    }
+
+    &.dfscard-4 {
+        background-image: url('../img/dfs-tour-card4.webp');
+
+        &.dfscard-bg-none {
+            .dfscard-upper {
+                background-image: url('../img/dfs-tour-card4.webp');
+            }
+        }
+
+    }
+
+    &.dfscard-bg-none {
+        padding: 0;
+        background-image: none;
+        box-shadow: 0px 7px 20px rgba(0, 0, 0, 0.05);
+        background-color: $white;
+
+        .dfscard-mid {
+            padding: 0 40px;
+            margin: 0;
+            height: auto;
+
+            @media (max-width:$laptop-large) {
+                padding: 0 30px;
+            }
+
+            @media (max-width:$breakpoint-large-down) {
+                padding: 0 20px;
+                min-height: inherit;
+            }
+        }
+
+        .dfscard-sp {
+            height: auto;
+        }
+
+        .dfscard-upper {
+            background-size: cover;
+            background-position: center right;
+            background-repeat: no-repeat;
+            border-radius: 10px 10px 0 0;
+            height: 170px;
+
+            @media (max-width:$laptop-large) {
+                height: 120px;
+                min-height: 120px;
+            }
+
+            .dfs-tr-upcoming {
+                margin-left: 0;
+                margin-right: 10px;
+            }
+
+            .dfs-name {
+                font-size: $font-size-h2;
+                max-width: inherit;
+                white-space: nowrap;
+                overflow: hidden;
+                display: block;
+
+                @media (max-width:$laptop-large) {
+                    font-size: $font-size-h3;
+                }
+
+                @media (max-width:$window_width) {
+                    margin-top: 0px;
+                    font-size: $font-size-h4;
+                }
+            }
+
+            .dfs-tr-date-in {
+                font-size: $font-size-medium;
+                display: flex;
+
+                @media (max-width:$laptop-large) {
+                    font-size: $font-base;
+                }
+
+            }
+
+            .dfs-txtlf {
+                margin-left: 40px;
+                margin-top: 10px;
+                padding-top: 0;
+
+                @media (max-width:$laptop-large) {
+                    margin-left: 30px;
+                }
+
+                @media (max-width:$window_width) {
+                    margin-left: 24px;
+                    margin-right: 24px;
+                }
+            }
+
+            .dfs-league-name {
+                margin-left: 10px;
+                display: inline-block;
+                flex: 1;
+                white-space: nowrap;
+                overflow: hidden;
+
+                &:before {
+                    content: "";
+                    width: 7px;
+                    height: 7px;
+                    background-color: $white;
+                    border-radius: 20px;
+                    margin-right: 8px;
+                    display: inline-block;
+                    position: relative;
+                    top: -2px;
+
+                    @media (max-width:$window_width) {
+                        top: 0;
+                    }
+                }
+            }
+
+        }
+
+        .dfscard-win-prize {
+            color: $body_text_color2;
+        }
+
+        .rnk-status {
+            border: 1px solid #E1E1E1;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .dfscard-ldr-rnk-rt {
+            border-radius: 10px;
+            border: 1px solid #E1E1E1;
+
+            @media (max-width:$window_width) {
+                margin-top: 10px;
+            }
+        }
+
+        .dfscard-sponsor {
+            .dfs-tri-lg {
+                padding-top: 0;
+            }
+
+            @media (max-width:$window_width) {
+                margin: 0;
+                align-items: center;
+                padding: 20px;
+
+                &.no-gap {
+                    padding: 0;
+                    height: auto;
+                }
+
+                .dfs-view-gm {
+                    margin-left: 0;
+                    font-size: $font-base;
+                    margin-top: 2px;
+                }
+
+                .dfs-lgrt {
+                    padding: 0;
+                }
+            }
+        }
+
+        .dfs-tr-live {
+            margin-left: 0;
+            margin-right: 10px;
+        }
+    }
+}
+
+.dfs-tr-name {
+    padding: 40px 40px 0 40px;
+    font-weight: 500;
+
+    @media (max-width:$laptop-large) {
+        padding: 20px 30px 0 30px;
+    }
+
+    .dfstr-type {
+        font-size: $font-size-h5;
+        font-weight: 500;
+        color: $white;
+        text-transform: uppercase;
+        white-space: nowrap;
+        max-width: 360px;
+        display: block;
+        overflow: hidden;
+
+        @media (max-width:$laptop-large) {
+            font-size: $font-base;
+        }
+
+        @media (max-width:$window_width) {
+            max-width: 244px;
+        }
+
+    }
+
+    @media (max-width:$window_width) {
+        padding: 24px 24px 0 24px;
+    }
+
+    .dfs-name {
+        font-family: $font-trim-bold;
+        line-height: 1;
+        text-transform: uppercase;
+        font-size: 40px;
+        color: $white;
+        overflow: hidden;
+        max-width: 360px;
+        max-height: 76px;
+
+        @media (max-width:$laptop-large) {
+            font-size: $font-size-h3;
+            max-height: 50px;
+        }
+
+        @media (max-width:$window_width) {
+            // font-size: $font-size-h2;
+            max-height: inherit;
+            line-height: 1.1;
+            max-width: 248px;
+        }
+    }
+}
+
+.dfs-tr-date {
+    display: flex;
+    align-items: center;
+    margin: 10px 40px 0;
+
+    @media (max-width:$laptop-large) {
+        margin: 10px 30px 0;
+    }
+
+    @media (max-width:$window_width) {
+        margin: 8px 24px 0;
+    }
+}
+
+.dfs-tr-date-in {
+    font-weight: 500;
+    font-size: $font-size-h4;
+    color: $white;
+    overflow: hidden;
+
+    @media (max-width:$laptop-large) {
+        font-size: $font-base;
+    }
+
+    text-transform: uppercase;
+
+    .icon-clock-five {
+        margin-right: 5px;
+        position: relative;
+        top: -1px;
+    }
+}
+
+.dfs-tr-live {
+    background-color: $alert_danger_color;
+    border-radius: 20px;
+    width: 47px;
+    min-width: 47px;
+    font-size: 9px;
+    text-align: center;
+    color: $white;
+    margin-left: 10px;
+    padding: 0 .25rem;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    line-height: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+
+    span {
+        height: 6px;
+        width: 6px;
+        background-color: $white;
+        border-radius: 50%;
+        display: inline-block;
+        margin-right: 3px;
+    }
+}
+
+.dfs-hd-row {
+    display: flex;
+    justify-content: space-between;
+    // font-style: italic;
+    // font-weight: 500;
+    font-family: $font-trim-bold;
+    font-size: $font-base;
+    text-transform: uppercase;
+
+    .dfs-txt-lf {
+        color: $black;
+    }
+
+    .dfs-rk-rt {
+        i {
+            font-size: $font-size-h5;
+            color: var(--primary-color);
+            font-style: normal;
+            cursor: pointer;
+
+            @media (max-width:$window_width) {
+                font-size: $font-base;
+            }
+        }
+
+        @media (max-width:$window_width) {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+    }
+
+    @media (max-width:$window_width) {
+        border-bottom: solid 1px #E1E1E1;
+        padding: 5px 15px;
+        align-items: center;
+        height: 46px;
+        margin: -10px -10px 15px;
+
+        .for-mobile-hide {
+            display: none;
+        }
+
+        .for-mobile-rank {
+            display: block;
+        }
+
+        .for-mobile-rank-txt {
+            display: block;
+        }
+    }
+}
+
+.for-mobile-rank {
+    display: none;
+    font-size: $font-size-h3;
+    color: $black;
+}
+
+.for-mobile-rank-txt {
+    display: none;
+}
+
+.dfscard-ldr-with-your {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 14px;
+
+    @media (max-width:$window_width) {
+        gap: 10px;
+        margin-top: 10px;
+        flex-direction: column;
+    }
+}
+
+.dfscard-ldr-rnk-lf {
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    min-width: 112px;
+    max-width: 112px;
+    color: var(--secondary-color);
+    padding: 15px 10px;
+    text-align: center;
+    position: relative;
+    min-height: 202px;
+
+    @media (max-width:$window_width) {
+        min-width: 90px;
+        padding: 3px;
+        max-width: inherit;
+        position: relative;
+        min-height: 46px;
+        text-align: left;
+        border-radius: 50px;
+        align-items: center;
+        display: none;
+    }
+
+    .yr-rnk-txt {
+        font-size: $font-base;
+        font-style: italic;
+        font-weight: 500;
+        text-transform: uppercase;
+
+        @media (max-width:$window_width) {
+            order: 2;
+            flex: 1;
+            padding: 0 10px;
+            font-size: $font-size-medium;
+
+        }
+    }
+
+    .yr-rnk-img {
+        margin: 13px auto 0;
+        display: block;
+
+        @media (max-width:$window_width) {
+            margin: 0;
+            display: block;
+            order: 1;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+            border-radius: 75px;
+
+            @media (max-width:$window_width) {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    }
+
+    .yr-rnk-view {
+        font-size: 34px;
+        font-weight: 500;
+        margin: 6px 0 3px;
+
+        @media (max-width:$laptop-large) {
+            font-size: $font-size-h3;
+        }
+
+        @media (max-width:$window_width) {
+            margin: 0;
+            order: 3;
+            padding-right: 20px;
+        }
+
+        i {
+            display: block;
+            font-size: 16px;
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 10px;
+        }
+
+        @media (max-width:$window_width) {
+            i {
+                display: none;
+            }
+        }
+    }
+}
+
+.dfscard-ldr-rnk-rt {
+    padding: 10px 15px;
+    width: 100%;
+    cursor: pointer;
+
+    @media (max-width:$window_width) {
+        padding: 10px;
+    }
+}
+
+.dfscard-rank-view {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    margin-top: 15px;
+
+    @media (max-width:$breakpoint-large-down) {
+        gap: 30px;
+        margin-top: 7px;
+        justify-content: space-evenly;
+    }
+
+    .rnk-card {
+        @media (max-width:$window_width) {
+            width: 50px;
+            position: relative;
+            padding-bottom: 24px;
+        }
+    }
+
+    .rnk-img {
+        img {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto;
+            border-radius: 80px;
+            display: block;
+            // object-fit: cover;
+            border: solid 1px $gray-500;
+
+            @media (max-width:$laptop-large) {
+                width: 60px;
+                height: 60px;
+            }
+
+            @media (max-width:$window_width) {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    }
+
+    .rnk-view {
+        text-align: center;
+        font-size: $font-base;
+        margin-top: 8px;
+        color: $primary_text_color;
+
+        @media (max-width:$window_width) {
+            word-break: break-all;
+            max-width: 50px;
+            font-size: $font-size-small;
+            line-height: 14px;
+            margin-top: 5px;
+        }
+
+        .rnk-st {
+            display: block;
+            font-weight: 700;
+            font-size: $font-size-medium;
+            font-family: $font-trim-bold;
+            margin-top: 6px;
+
+            @media (max-width:$window_width) {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                font-size: $font-base;
+            }
+        }
+    }
+}
+
+.dfscard-sponsor-img-div {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 0;
+    right: 0;
+    height: 52px;
+    width: 140px;
+    background-color: #FFF;
+    border-radius: 55px 0 10px 0;
+    padding: 0 0 0 10px;
+}
+
+.dfscard-sponsor-img {
+    width: 90px;
+    aspect-ratio: 80 / 25;
+}
+
+.dfscard-mid {
+    min-height: 206px;
+    background-color: $white;
+    border-radius: 10px;
+    margin: 30px 40px;
+    height: 210px;
+
+    @media (max-width:$laptop-large) {
+        margin: 30px;
+        min-height: 120px;
+        height: 200px;
+    }
+
+    @media (max-width:$window_width) {
+        margin: 20px;
+        height: auto;
+        min-height: 165px;
+    }
+}
+
+.dfscard-mid-bl-btn {
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    font-size: $font-size-h4;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    height: 60px;
+    line-height: 54px;
+    text-align: center;
+    font-weight: 700;
+    max-width: 370px;
+    margin: 40px auto 0;
+    cursor: pointer;
+    border: solid 2px transparent;
+    transition: all .3s;
+
+    &:hover {
+        color: color-mix(in srgb, var(--primary-color), $black 5%);
+        box-shadow: 0px 0px 12px rgba($black, 0.3);
+    }
+
+    &.dfsbtn-outline {
+        background-color: transparent;
+        border-color: $white;
+        color: $white;
+    }
+
+    @media (max-width:$laptop-large) {
+        height: 44px;
+        line-height: 40px;
+        font-size: $font-size-medium;
+        max-width: 300px;
+    }
+
+    @media (max-width:$breakpoint-large-down) {
+        height: 34px;
+        line-height: 30px;
+        font-size: $font-base;
+        max-width: 300px;
+    }
+
+    @media (max-width:$window_width) {
+        max-width: 220px;
+    }
+
+}
+
+.dfscard-sponsor {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0 0 40px;
+    height: 75px;
+
+    @media (max-width:$laptop-large) {
+        padding: 0 0 0 30px;
+    }
+
+    @media (max-width:$breakpoint-large-down) {
+        position: static;
+        align-items: center;
+    }
+
+    @media (max-width:$window_width) {
+        padding: 0 0 0 24px;
+        margin-top: 30px;
+        height: 55px;
+    }
+}
+
+.dfscard-sp {
+    margin: 30px;
+    height: 210px;
+
+    @media (max-width:$window_width) {
+        margin: 20px 24px;
+        height: auto;
+    }
+
+    img {
+        border-radius: 10px;
+        width: 100%;
+        max-height: 120px;
+        object-fit: cover;
+    }
+}
+
+.dfs-txtlf {
+    color: $white;
+    font-size: $font-base;
+    padding-top: 20px;
+
+    @media (max-width:$breakpoint-large-down) {
+        position: static;
+        margin: 0px;
+    }
+
+    @media (max-width:$window_width) {
+        padding-bottom: 22px;
+        font-size: $font-size-small;
+    }
+
+    .txt-link {
+        margin-right: 10px;
+        display: inline-block;
+        cursor: pointer;
+        text-decoration: underline;
+        font-weight: 700;
+
+        &:hover {
+            text-decoration: none;
+        }
+
+        &.cr-sym {
+            width: 6px;
+            height: 6px;
+            border: solid 1px $white;
+            border-radius: 10px;
+        }
+    }
+}
+
+.dfs-view-gm {
+    font-size: $font-size-h4;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 20px;
+    cursor: pointer;
+
+    &:hover {
+        color: color-mix(in srgb, var(--primary-color), $black 5%);
+    }
+
+    @media (max-width:$laptop-large) {
+        font-size: $font-size-medium;
+    }
+}
+
+.dfs-lgrt {
+    padding: 0px 40px 30px 0;
+
+    &.dfs-tri-lg {
+        background-color: $white;
+        padding: 0 20px 0 40px;
+        border-radius: 180px 0 20px 0;
+        min-width: 160px;
+        max-width: 300px;
+        height: 75px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        @media (max-width:$window_width) {
+            min-width: 100px;
+            max-width: 260px;
+            height: 55px;
+        }
+    }
+
+    .img-fluid {
+        width: 60px;
+
+        @media (max-width:$window_width) {
+            width: 46px;
+        }
+
+        &:nth-child(2) {
+            margin-left: 30px;
+        }
+    }
+}
+
+.dfscard-mid-win {
+    margin: 30px 40px;
+    height: 210px;
+
+    @media (max-width:$window_width) {
+        margin: 20px 30px;
+        height: 180px;
+    }
+
+    @media (max-width:$window_width) {
+        margin: 30px 20px;
+        height: auto;
+    }
+}
+
+.dfscard-rnk-list {
+    display: flex;
+    gap: 14px;
+    .dfscard-coin-amt{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .dfscard-real-amt {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        border: 3px solid transparent;
+        background: linear-gradient(white, white) padding-box,
+            linear-gradient(120deg, #00a158, #93e900) border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: $font-base;
+        color: #00a158;
+        padding-top: 2px;
+    }
+
+
+    .prizeDistribution-amount {
+        color: $body_text_color2;
+        font-family: $font-trim-bold;
+        font-size: $font-size-h4;
+        font-weight: 700;
+        text-align: center;
+        @include desktop-styles-class {
+                margin-top: 11px;
+            }
+       
+    }
+
+    .dfscard-coin-amt {
+        img {
+            width: 25px;
+            height: 25px;
+        }
+    }
+
+    @media (max-width:$window_width) {
+        gap: 10px;
+    }
+
+    img {
+        width: 70px;
+        object-fit: cover;
+
+        @media (max-width:$window_width) {
+            width: 40px;
+        }
+    }
+
+    .rnk-status {
+        background-color: $white;
+        width: calc(126px - 14px);
+        height: 112px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: $body_text_color;
+        border-radius: 5px;
+
+        @media (max-width:$window_width) {
+            width: calc(126px - 10px);
+            height: 68px;
+            max-width: 68px;
+        }
+
+        &.dfs-viewall {
+            background-color: rgba($white, 0.6);
+            color: $black;
+            font-size: $font-size-medium;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.3s;
+
+            @media (max-width:$window_width) {
+                font-size: $font-base;
+            }
+
+            &:hover {
+                background-color: var(--secondary-color);
+                color: var(--primary-color);
+            }
+        }
+
+        .rnkview {
+            position: absolute;
+            left: -7px;
+            top: 10px;
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            padding: 0 5px;
+            height: 21px;
+            width: 30px;
+            border-radius: 3px;
+            font-size: $font-size-small;
+            font-weight: 700;
+
+            @media (max-width:$window_width) {
+                top: 4px;
+                height: 17px;
+                width: 25px;
+                font-size: $font-size-xsmall;
+            }
+        }
+    }
+}
+
+.dfs-tr-compt {
+    font-size: 12px;
+    color: $white;
+    border-radius: 30px;
+    padding: 0px 5px 1px;
+    background-color: $alert_success_color;
+    margin-left: 10px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.dfs-tr-upcoming {
+    font-size: $font-base;
+    color: $white;
+    border: solid 1px $danger;
+    border-radius: 30px;
+    margin-left: 10px;
+    padding: 0 5px;
+    background-color: rgba($black, 0.4);
+    min-width: 80px;
+    text-align: center;
+    text-transform: uppercase;
+
+    @media (max-width:$window_width) {
+        height: 20px;
+        line-height: 17px;
+        font-size: $font-size-small;
+        padding: 1px 5px;
+    }
+
+    strong {
+        font-weight: 700;
+    }
+}
+
+.dfscard-win-prize {
+    font-size: $font-size-h4;
+    color: $white;
+    font-style: italic;
+    font-weight: 700;
+    margin-bottom: 15px;
+
+    @media (max-width:$breakpoint-large-down) {
+        font-size: $font-size-medium;
+        line-height: 1.1;
+    }
+}
+
+.dfs-winimg {
+    overflow: hidden;
+    border-radius: 5px;
+
+    img {
+        width: 112px;
+        max-width: 112px;
+        max-height: 112px;
+        object-fit: cover;
+
+        @media (max-width:$window_width) {
+            max-width: 50px;
+            max-height: 50px;
+        }
+    }
+}
+
+.dfscard-mid-bnr {
+    margin-top: 40px;
+
+    .dfscard-sp {
+        margin-top: 0;
+    }
+}
+
+.dfscard-mid-sdw-out {
+    height: 220px;
+    margin-top: 20px;
+
+    @media (max-width:$window_width) {
+        height: auto;
+        margin-top: 30px;
+    }
+}
+
+.dfscard-mid-shadow {
+    background-image: linear-gradient(90deg, rgba($white, 0.2) 0%, rgba(255, 255, 255, 0) 70%);
+    padding: 15px 40px;
+
+    @media (max-width:$laptop-large) {
+        padding: 15px 30px;
+    }
+
+    @media (max-width:$breakpoint-large-down) {
+        padding: 6px 20px;
+    }
+
+    @media (max-width:$window_width) {
+        padding: 15px 24px;
+    }
+
+    .dfscard-win-prize {
+        font-size: $font-size-h2;
+        margin-bottom: 0;
+        max-width: 290px;
+        font-style: normal;
+
+        @media (max-width:$laptop-large) {
+            font-size: $font-size-h3;
+        }
+
+        @media (max-width:$breakpoint-large-down) {
+            font-size: $font-size-h4;
+        }
+
+        @media (max-width:$window_width) {
+            font-size: $font-size-h4;
+            max-width: 200px;
+        }
+    }
+}
+
+.btn-back-link {
+    background: transparent !important;
+    border: none;
+    padding:  0 5px 0 0;
+
+    i {
+        font-size: $font-size-h3;
+    }
+}
+
+.dfs-heading-back-lf {
+    .dfs-question-htp {
+        border: solid 1px var(--primary-color);
+        border-radius: 50px;
+        width: 24px;
+        height: 24px;
+        color: var(--primary-color);
+        font-weight: 700;
+        font-size: $font-size-medium;
+        margin-left: 10px;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    .mdl-nm {
+        width: auto !important;
+
+        &::after {
+            opacity: 0 !important;
+        }
+    }
+
+}
+
+.tour-filter-tooltip {
+    ul {
+        list-style-type: none;
+        padding: 0 !important;
+    }
+}
+
+.DFS-tour-dtl {
+    .score-card {
+        background-color: var(--primary-color);
+        padding: 20px;
+        border-radius: 10px 10px 0 0;
+
+        @media (max-width:$window_width) {
+            border-radius: 0;
+            padding-top: 0;
+        }
+
+        .top-user-detail {
+            color: $white;
+
+            .user-name {
+                color: var(--secondary-color) !important;
+
+                @include desktop-styles-class {
+                    font-size: $font-base !important;
+                }
+            }
+
+            .contest-prizes,
+            .won-amt {
+                color: var(--secondary-color) !important;
+            }
+
+            .team-name {
+                @include desktop-styles-class {
+                    font-size: $font-size-h4 !important;
+                }
+
+                color: var(--secondary-color) !important;
+                font-weight: 500;
+            }
+        }
+    }
+
+    .user-list-wrap {
+        min-height: 350px;
+        background-color: $white;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .page-title-block {
+        display: none;
+
+        @include desktop-styles-class {
+            display: flex;
+            justify-content: space-between;
+        }
+    }
+
+    .dfs-ld-fixtures-card {
+        text-align: center;
+
+        .dfs-tour-name {
+            font-size: $font-size-h4;
+            color: $body_text_color2;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .dfs-tour-date {
+            font-size: $font-base;
+            color: $body_text_color2;
+        }
+
+    }
+
+    .dfs-cmt-r {
+        background-color: $alert_success_color;
+        font-size: $font-size-small;
+        color: $white;
+        font-weight: 500;
+        border-radius: 20px;
+        padding: 0 10px 2px;
+    }
+
+    .user-list-wrap {
+        thead tr {
+            th {
+                background-color: $white;
+            }
+        }
+
+        tbody tr {
+            &.you-tr {
+                border-top: 1px solid rgba($black, 0.4);
+
+                td {
+                    border-top: none;
+                }
+            }
+
+            td {
+                border-top-color: rgba($black, 0.4);
+
+                &.user-name-td {
+                    border-top-color: rgba($black, 0.4);
+                }
+            }
+        }
+    }
+}
+
+.dfs-joined-tag {
+    background-color: $alert_success_color;
+    color: $white;
+    text-transform: uppercase;
+    font-size: 12px;
+    padding: 0px 10px;
+    transform: rotate(-33deg);
+    display: block;
+    text-align: center;
+    width: 90px;
+    position: absolute;
+    left: -24px;
+    top: 6px;
+    line-height: 18px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+
+    @media (max-width:$laptop-large) {
+        line-height: 16px;
+        font-size: 11px;
+    }
+}
+
+.dfscard-upper {
+    position: relative;
+    overflow: hidden;
+    height: 200px;
+
+    @media (max-width:$laptop-large) {
+        height: 130px;
+    }
+
+    @media (max-width:$window_width) {
+        height: auto;
+    }
+}
+
+.sp-banner-only {
+    img {
+        border-radius: 10px;
+        object-fit: cover;
+        width: 100%;
+        margin-top: 30px;
+
+        @media (max-width:$laptop-large) {
+            margin-top: 20px;
+            height: 100px;
+        }
+
+        @media (max-width:$window_width) {
+            margin-top: 10px;
+            height: 70px;
+        }
+    }
+}
+
+.no-bnr-view-all {
+    margin-top: 70px;
+
+    @media (max-width:$window_width) {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .dfs-view-gm {
+        border: solid 1px var(--primary-color);
+        margin: 0 auto;
+        max-width: 300px;
+        text-align: center;
+        padding: 7px 15px;
+        border-radius: 8px;
+
+        @media (max-width:$window_width) {
+            font-size: $font-base;
+            max-width: 220px;
+        }
+    }
+}
+
+.participatns-joined-tag{
+    color: $secondory_text_color;
+    font-size: $font-size-small;
+    display: flex;
+    align-items: center;
+    i{
+        font-size: $font-base;
+        margin-right: 5px;
+    }
+}

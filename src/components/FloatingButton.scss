@@ -1,0 +1,11 @@
+.bottom-footer {
+    .slide-effect {
+        transition: bottom 0.3s ease;
+    }
+}
+
+.bottom-footer.visible {
+    .slide-effect {
+        bottom: -50px;
+    }
+}

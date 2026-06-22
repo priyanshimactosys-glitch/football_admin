@@ -1,0 +1,42 @@
+.all-leagues{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+.sort-contest-section{
+    font-size: $font-size-small;
+    font-weight: 700;
+    color: $primary_text_color;
+    padding: 6px 16px;
+    background: var(--secondary-color);
+    border-radius: 7px;
+    position: relative;
+    p{
+        color: $help_text_color;
+        text-transform: none;
+        font-size: $font-size-h6;
+        margin-bottom: 0;
+    }
+    .verity-count {
+        background: var(--primary-color);
+        color:var(--secondary-color);
+        font-size: $font-size-small;
+        font-weight: 700;
+        text-align: center;
+        padding: 4px 13px;
+        border-radius: 20px;
+        position: absolute;
+        top: 50%;
+        right: 36px;
+        transform: translateY(-50%);
+        line-height: 18px;
+    }
+    i{
+        position: absolute;
+        top: 50%;
+        right: 16px;
+        transform: translateY(-50%);
+        color: $gray-550;
+        font-size: $font-size-small;
+        cursor: pointer;
+    }
+}

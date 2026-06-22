@@ -1,0 +1,256 @@
+.h2h-card {
+    cursor: pointer;
+
+    .h2h-card-header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 15px 0;
+        .h2h-left-section{
+        display: flex;
+        flex-direction: row;
+        }
+        .h2h-left-section-child{
+         display: flex;
+         flex-direction: row;
+         .info-hh{
+           margin-left: 5px
+         }
+        }
+        &.h2h-new{
+            align-items: center;
+            justify-content: space-between;
+        }
+        // @include media-breakpoint-down(md) {
+        //     padding: 15px;
+        // }
+
+        .info-hh {
+            margin-left: auto;
+            cursor: pointer;
+        }
+
+        img {
+            width: 35px;
+            height: 35px;
+            margin-right: 10px;
+        }
+
+        h4 {
+            font-size: 16px;
+            // font-family: $font-roboto;
+            font-weight: 700;
+            color: $body_text_color2;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        P {
+            color: $body_text_color;
+            margin: 0;
+            font-size: 11px;
+        }
+
+        // @media (max-width:767px) {
+        //     padding: 12px 15px 15px 20px;
+        // }
+    }
+
+    // border: 1px solid $app_text_color;
+    border-radius: 20px;
+    //margin: 0 15px;
+
+    .h2h-card-body {
+        font-size: 12px;
+        color: $primary_text_color;
+        margin: 0;
+        padding: 0 15px 0 20px;
+    }
+
+    .btn {
+        width: 100%;
+        border-radius: 0 0 20px 20px;
+        font-size: 12px;
+        padding: 6px 12px;
+        // font-family: $font-roboto;
+        font-weight: 500;
+        margin-top: 10px;
+    }
+
+    .h2h-btm-box {
+        display: flex;
+        justify-content: space-between;
+        gap: 0 20px;
+        .left-box-h2h {
+            padding: 15px 12px;
+            flex: 1;
+            border-radius: 10px;
+            background-color: #ffffff;
+            border: 1px solid #DFDFDF;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0px 2px 8px rgba($black, 0.06);
+            @include desktop-styles-class{
+                border: 1px solid #ffffff;
+            }
+            .icon-name {
+                margin: 0px !important;
+
+                i {
+                    font-size: 40px;
+                    margin-right: 10px;
+                    color: #93A3B1;
+                }
+
+
+            }
+
+            .name-contest {
+                // width: 48%;
+                color: #333333;
+                font-size: $font-size-h5;
+                font-family: $font-trim-bold;
+                span {
+                    display: flex;
+                }
+
+                div {
+                    width: fit-content;
+                    color: #333333 !important;
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 1px;
+                }
+            }
+        }
+
+        .ef-btn {
+            cursor: pointer;
+            height: 30px;
+            width: 80px;
+            background-color: var(--primary-color);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary-color);
+            font-weight: 700;
+            font-size: $font-base;
+            letter-spacing: 0;
+            &.big-currency{
+                font-size: 10px;
+                top: 0px !important;
+            }
+            @include desktop-styles-class{
+                // margin-right: 40px;
+                width: 90px;
+            }
+        }
+
+        .rt-box-h2h {
+            width: 25%;
+            padding: 15px 10px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            border: 1px solid #DFDFDF;
+            // font-family: $font-roboto;
+            box-shadow: 0px 2px 8px rgba($black, 0.06);
+            @include desktop-styles-class{
+                background-color: transparent;
+                color: var(--primary-color);
+            }  
+            .vm-txt {
+                color: var(--primary-color);
+                font-size: 14px;
+                // font-weight: 500;
+                letter-spacing: 0;
+                line-height: 17px;
+                text-transform: uppercase;
+                text-align: center;
+                // font-family: $font-roboto;
+                @media screen and (max-width: 360px) {
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+}
+
+
+
+.upcoming-contest-title {
+    &.h2h {
+        margin-top: 20px;
+        // font-family: $font-roboto;
+        font-weight: normal;
+        color: $primary_text_color;
+        margin-bottom: 15px;
+    }
+}
+
+
+.is-mega-contest {
+    +.h2h-card {
+        margin-top: 20px;
+    }
+}
+
+.h2h-clist-shimmer {
+    .css-g3fk1c {
+        width: 50%;
+        display: inline-block;
+        vertical-align: middle;
+    }
+}
+
+.h2h-bottom {
+    bottom: 0 !important;
+}
+
+.arrow-df {
+    display: flex;
+    margin-left: 10px;
+    padding-right: 5px;
+}
+
+.white-dv {
+    // color: #FFFFFF;
+}
+
+.clr3 {
+    display: flex;
+
+    div {
+        color: #333333 !important;
+        display: flex;
+        align-items: center;
+    }
+}
+.left-box-view-new{
+    display: flex;
+    align-items: center;
+}
+.rt-box-h2h-new{
+.vm-txt-new{
+    font-weight: 500;
+    font-size: $font-size-small;
+    color: $body_text_color2;
+    line-height: 1.6;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.arrow-view{
+    margin-left: 3px;
+    font-weight: 500;
+    font-size: $font-size-small;
+    color: $body_text_color2;
+    line-height: 1.6;
+    cursor: pointer;
+}
+}
+
+// ================== Responsive CSS ================

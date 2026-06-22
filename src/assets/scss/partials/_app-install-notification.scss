@@ -1,0 +1,134 @@
+.app-install-root{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    max-width: $window-width;
+    background-color: $white;
+    box-shadow: 0 0 8px 0 rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.app-install-close-bt{
+    position: absolute;
+    top: 10px;
+    right: 11px;
+    color: $help_text_color;
+    font-size: 8px;
+    padding: 5px;
+    z-index: 1;
+}
+.app-install-container{
+    border: 1px solid var(--primary-color);
+    border-radius: 7px;
+    box-shadow: 0 0 8px 0 rgba(0,0,0,0.2);
+    margin: 10px;
+    padding: 15px 0px;
+}
+.app-install-left-container{
+    display: inline-block;
+}
+.app-install-brand-logo{
+    max-height: 44px;
+    max-width: 104px;
+    overflow: hidden;
+    margin-left: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    @media screen and(max-width: 428px){
+        display: none;
+    }
+}
+.app-install-description-container{
+    display: inline-block;
+    margin-left: 15px;
+    vertical-align: middle;
+}
+.app-install-description-one{
+    color: $primary_text_color;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 16px;
+}
+.app-install-description-two{
+    color: $primary_text_color;
+    font-size: 10px;
+}
+.app-install-right-container{
+    margin-top: 6px;
+    float: right;
+}
+.app-install-text-container{
+    margin-right: 15px;
+    background-color: var(--primary-color);
+    border-radius: 15px;
+    padding: 0 7px;
+    min-width: 80px;
+    display: flex;
+    height: 24px;
+    align-items: center;
+    i{
+        color:$white;
+        margin-left: 2px;
+        margin-right: 4px;
+    }
+    img{
+        width: 13px;
+        margin-left: 2px;
+        margin-right: 4px;
+    }
+    &.downloading {
+        background-color: $help_text_color;
+    }
+}
+.download-progress-bar {
+    width: 80px;
+    height: 4px;
+    background-color: #c0c0c0;
+    border-radius: 3px;
+    position: relative;
+    margin: 10px 15px 10px 0;
+    span {
+        position: absolute;
+        left: 0;
+        top: 0;
+        border-radius: 3px;
+        width: 0;
+        height: 4px;
+        background-color: var(--primary-color);
+        transition: width 200ms;
+        &.error {
+            background-color: $red;
+            width: 100% !important;
+
+        }
+    }
+}
+.ic-android{
+    height: 10.61px;
+    width: 8.39px;
+    background-color: $white;
+}
+
+.app-install-text{
+    color: var(--secondary-color);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 14px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.body-dark-theme{
+    .app-install-root{
+        background: $darkT_view_bg_color;
+    }
+    .app-install-container{
+        border-color: $darkT_primary;
+    }
+    .app-install-text-container{
+        background: $darkT_primary;
+    }
+    .app-install-description-one,
+    .app-install-description-two,
+    .app-install-close-bt{
+        color: $darkT_primary_text_color;
+    }
+}

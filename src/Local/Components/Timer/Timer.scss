@@ -1,0 +1,13 @@
+// // @import "../../../assets/scss/bootstrap/bootstrap.scss";
+.timer {
+  &.link-danger {
+    color: $danger;
+    // font-family: $font-roboto;
+    font-weight: 700;
+  }
+  &.link-normal {
+    color: $white;
+    // font-family: $font-roboto;
+    font-weight: 700;
+  }
+}

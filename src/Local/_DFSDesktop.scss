@@ -1,0 +1,1756 @@
+.desktop-wrap {
+  // @include media-breakpoint-up(md) {
+    &.desktop-specific {
+      // css for desktop other static pages
+      .web-container {
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 24px !important;
+        // margin-bottom: 24px;
+        padding-top: 0;
+        max-width: 768px;
+        min-height: 84vh;
+        border-radius: 10px;
+        &.sport-hub-scroll {
+          max-width: 853px;
+          padding-bottom: 0 !important;
+          display: flex;
+          justify-content: space-between;
+          background: transparent !important;
+          .hub-ad-left{ 
+            display: block;
+            width: calc(294px - 30px);
+            margin-right: 30px;                       
+            .img-fluid{
+              border-radius: 10px;
+              width: 100%;
+              position: sticky;
+              top: 0;
+            }            
+          }
+          .dashboard-container{
+            max-width: 550px;
+            width: 100%;
+            margin: auto;
+            background-color: $white;
+            border-radius: 10px;
+            // max-height: 1300px;
+            overflow-x: hidden;
+            overflow-y: auto;
+            &::-webkit-scrollbar {
+              width: 5px;
+              height: 5px;
+              border-radius: 5px;
+            }
+            &::-webkit-scrollbar-track {
+                background: transparent;
+                border-radius: 5px;
+            }
+            &::-webkit-scrollbar-thumb {
+                background: $border_color;
+                border-radius: 5px;
+            }
+            &::-webkit-scrollbar-thumb:hover {
+                background: $border_color;
+            }
+            .new-sports-hub-changes{
+              max-width:400px;
+              margin-left: auto;
+              margin-right: auto;
+              .sports-hub-img-view{
+                @media (min-width: 768px){
+                  zoom: normal;
+                }
+                width: 360px;  
+              }
+              .second-ing-quiz-refer-container{
+                @media (min-width: 768px){
+                  zoom: normal;
+                }
+              }
+            }
+          }
+        }     
+
+        &.self-exc-wrap {
+          min-height: 84vh;
+          background-color: transparent;
+          padding: 0;
+          border-radius: 0;
+          .app-header-style {
+              display: block;
+          }
+          .webcontainer-inner{
+            padding: 24px 24px 180px 24px;
+            background-color: $white;
+            border-radius: 10px;
+            position: relative;
+          }
+          .btn-btm-fixed {
+            max-width: 768px;
+            border-radius: 50px;
+            max-width: 300px;
+            margin: 0 auto;
+            left: 0;
+            right: 0;
+            bottom: 20px;
+          }
+        }
+        &.add-funds-wrapper{
+          background-color: $white;
+        }
+        &.xp-wrapper{
+          position: relative;
+          padding-bottom: 0 !important;
+          .app-header-style{
+            display: none;
+          }
+          .view-back-icon{
+            position: absolute;
+            right: auto;
+            top: 5px;
+            cursor: pointer;
+          }
+          .view-xp-level{
+            position: absolute;
+            right: 12px;
+            top: 5px;
+            left: auto;
+            cursor: pointer;
+          }
+          .experience-points-view{
+            position: relative;
+            margin-top: 0;
+            max-width: 768px;
+            background-size: 100% 100%;
+            border-radius: 10px 10px 0 0;
+          }
+          .tabs-primary-xp-level{
+            position: static !important;
+            max-width: 768px;
+            background-color: $white;
+            padding: 20px 24px 0px;
+          }
+          .tabs-primary {
+            background-color: $white;
+            border-radius: 0 0 10px 10px;
+            padding-bottom: 20px;
+            .top-fixed{
+              &.circular-tab {
+                .nav{
+                  max-width: 768px;
+                  li {
+                    a{
+                      padding: 12px 15px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+          .tab-content-view{
+            margin-top: 0;
+          }
+          .xp-list{
+            margin: 0 24px;
+            li{
+              border: solid 1px $border_color !important;
+              &:last-child{
+                margin-bottom: 0;
+              }
+            }
+          }
+          .xp-trans-list{
+            &:nth-child(even){
+              background-color: #fbfbfb;
+            }
+          }
+        }
+        &.Ftp-web-container {
+          &.new-leaderboard{
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 24px !important;
+            max-width: 768px;
+            border-radius: 10px; 
+            .date-l-view{
+              max-width: 768px;
+            }  
+            .app-header-style{
+              display: block;
+              padding-bottom: 0;
+              .row-container{
+                padding: 0 15px;
+                border-bottom: solid 1px $border_color;
+                .section-left{
+                  display: grid;
+                  .header-action{
+                    .icon-left-arrow{
+                      color: $black !important;
+                    }
+                  }
+                }
+              }
+              .section-middle{
+
+                .team-home-rf-leaderboard{
+                  color: $black;
+                }
+              }
+            }      
+          }          
+        }
+        &.notification-container{
+          border-radius: 0;
+          .app-header-style{
+            display: block;
+          }
+          .webcontainer-inner{
+            background-color: $white;
+            border-radius: 10px;
+            .notification-list{
+              max-height: 75vh;
+              &::-webkit-scrollbar {
+                width: 5px;
+                height: 5px;
+              }
+              &::-webkit-scrollbar-track {
+                  background: transparent;
+                  border-radius: 20px;
+              }
+              &::-webkit-scrollbar-thumb {
+                  background: $border_color;
+                  border-radius: 20px;
+              }
+              &::-webkit-scrollbar-thumb:hover {
+                  background: $border_color;
+              }
+            }
+            .card-notification{
+              &.congrats-notify{
+                border: 1px solid $green;
+              }
+            }
+          }
+        }
+        .app-header-style {
+          @include media-breakpoint-up(md) {
+            position: static;
+            background-color: transparent !important;
+            max-width: 768px;
+            margin: 0 auto;
+            height: auto;
+            padding-bottom: 24px;
+            .row-container {
+              padding: 0;
+              height: auto;
+              .section-left,
+              .section-right {
+                display: none;
+              }
+              .section-middle {
+                .app-header-text {
+                  font-size: $font-size-h5;
+                  color: $black !important;
+                  // font-family: $font-roboto;
+                  font-weight: 800;
+                  text-transform: uppercase;
+                  line-height: 1.1;
+                  // width: 240px;
+                  position: relative;
+                  padding: 0 5px;
+                  text-align: left;
+                  &:after {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 3px;
+                    width: 239px;
+                    height: 14px;
+                    z-index: 0;
+                    opacity: 0.15;
+                    background: linear-gradient(
+                      270deg,
+                      $app_bg_color 0%,
+                      var(--primary-color) 100%
+                    );
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      .static-page {
+        max-width: inherit !important;
+        background: transparent !important;
+        padding-bottom: 0;
+        .app-header-style {
+            display: block;
+          }
+        .webcontainer-inner {
+          @include media-breakpoint-up(md) {
+            margin: 0px auto !important;
+            max-width: 768px;
+            border-radius: 10px;
+            background-color: $white;
+          }
+          .world-map-img {
+            img {
+              border-radius: 10px 10px 0 0;
+            }
+          }
+        }
+        &.rules-scoring-static-page {
+          .sports-tab-nav {
+            &.sports-tab-rules {
+              position: static;
+              max-width: 768px;
+              border-radius: 10px 10px 0 0;
+              .nav {
+                max-width: 768px;
+              }
+            }
+          }
+        }
+      }
+      .how-earn-coins {
+        padding-bottom: 0 !important;
+        border-radius: 0;
+        .app-header-style{
+          display: block;
+        }
+        &.how-earn-coins-new {
+          .top-profile{
+            border-radius: 10px 10px 0 0;
+            .c-balance {
+              .coin-img{
+                width: 20px;
+                height: 20px;
+                top: -4px;
+              }
+              span{
+                color: $black;
+                font-size: $font-size-h4;
+                // font-family: $font-roboto;
+                font-weight: 800;
+              }
+            }
+          }
+          .benf-sec {
+            background-color: $white;
+            border-radius: 0 0 10px 10px;
+            .sec-heading {
+              color: $body_text_color;
+            }
+            .daily-benf-box {
+              border: solid 1px $border_color;
+            }
+          }
+        }
+        .list-type {
+          li {
+            border: solid 1px $border_color;
+            &:last-child {
+              margin-bottom: 0;
+            }
+          }
+        }
+      }
+      .redeem-coins-cont{
+        background-color: transparent !important;
+        border-radius:0;
+        .app-header-style{
+          display: block;
+        }
+        .row-container{
+          .section-right{
+            display: flex !important;
+            height: auto;
+            .earn-coin-hdr-link{
+              color: var(--primary-color) !important;
+              font-size: $font-base;
+              text-decoration: underline;
+            }
+          }
+        }
+        .top-primary{
+          border-radius: 10px 10px 0 0;
+          padding:20px 30px;
+          height: auto;
+          background-color: $white;
+          .ttl-amt{
+            color: $black;
+          }
+          .ttl-txt{
+            color: $gray-900;
+          }
+        }
+        .list-type{
+          background-color: $white;
+          border-radius: 0 0 10px 10px;
+          li{
+            width: calc(33.33% - 20px);
+            height: 270px;
+            margin-right: 10px;
+            margin-left: 10px;
+            .rdm-txt-sec{
+              height: 270px;
+            }
+          }
+        }
+      }
+      .wallet-wrapper {
+        border-radius: 0;
+        .app-header-style {
+          display: block;
+        }
+        .wallet-header{
+          border-radius: 10px 10px 0 0;
+        }
+        .wallet-body {
+          top: 0;
+          background-color: $white;
+          border-radius: 0 0 10px 10px;
+          padding: 30px;
+          .user-winning-section{
+            .user-winning-body{
+              &.border-bottom-0{
+                border: 1px solid $border-color !important;
+                border-radius: 10px;
+              }
+            }
+            &.net-winning-section{
+              .user-winning-body{
+                border: 1px solid $border-color;
+                border-radius: 10px;
+              }
+            }
+          }
+          .data-block-wrap{
+            .data-count-block{
+              border: 1px solid $border-color;
+            }
+          }
+          .cash-action {
+            .data-count-block{
+              padding-top: 8px;
+              &.offpg_on {
+                .count{
+                  margin-top: 0;
+                }
+              }
+            }            
+          }
+          &.wallet-body-with-verify {
+            margin-top: -81px;
+            background-color: $white;
+            border-radius: 0 0 10px 10px;
+            padding: 24px;
+            .user-winning-section {
+              border: solid 1px $border-color;
+              overflow: hidden;
+              &.net-winning-section {
+                .user-winning-body {
+                  border-bottom: none;
+                }
+              }
+            }
+            .data-block-wrap {
+              .data-count-block {
+                border: solid 1px $border-color;
+              }
+            }
+          }
+        }
+        &.affiliate-wrap {
+          background-color: transparent;
+          .summary-cont {
+            background-color: $white;
+          }
+          .user-list{
+            background-color: $white;
+            border-radius: 0 0 10px 10px;
+          }
+        }
+        &.refer-friend {
+          .page-header {
+            &.new-page-refer {
+              border-radius: 10px 10px 0 0;
+            }
+          }
+        }
+      }
+      .profile-section {
+        margin: 0 auto;
+        .select-gender{
+          .css-151xaom-placeholder{
+            display: none;
+          }          
+        }
+        .verification-block-container{
+          .overlay-on-input{
+            background-color: transparent;
+          }
+        }
+        &.web-container-fixed{
+            border-radius: 10px;
+            padding-bottom: 0;
+            .page-footer{
+                position: static;
+                margin: 0 auto;
+                max-width: 300px;
+                box-shadow: none;
+                .btn-primary{
+                    border-radius: 30px;                    
+                }
+            }
+        }
+        &.profile-view-section {
+          background-color: $white;
+          border-radius: 10px;
+          margin: 0 auto;
+          margin-top: 24px !important;
+          margin-bottom: 0;
+          padding-top: 0;
+          max-width: 768px;
+          .profile-verify-block{
+            max-width: calc(100% - 60px);
+          }
+        }
+        .user-profile-section {
+          border-radius: 10px 10px 0 0;
+          padding-top: 20px !important;
+        }
+        .profile-body {
+          background-color: $white;
+          border-radius: 0 0 10px 10px;
+          .xpprofile-card{
+            margin-left: 0;
+            margin-right: 0;
+            padding-left: 30px;
+            padding-right: 30px;
+          }
+          .playing-exp-block{
+            padding-top: 15px;
+            padding-left: 15px;
+            padding-right: 15px;
+          }
+        }
+        .data-block-wrap {
+          .data-count-block {
+            border-color: $border_color;
+          }
+        }
+      } 
+      .private-contest-parent{
+        &.private-contest-main-wrap{
+          .join-contest-btn{
+            margin: 0 auto;
+          }
+          .tab-parent-container{
+            .private-contest-parent {
+              &.false{
+                width: auto;
+              }
+            }
+          }
+          .app-header-style{
+            display: block;
+            background-color: var(--primary-color) !important;
+            padding-left: 15px;
+            padding-right: 15px;
+            .section-middle{
+              padding: 0 10px;
+            }
+            .section-left{
+              display: grid;
+            }
+            .section-right{
+              display: flex;
+            }
+          }
+        }
+      }
+      .private-contest-banner-contener{        
+        .banner-container{
+          margin-left: auto !important;
+          margin-right: auto !important;
+          .banner-text-new{
+            margin-top: 55px;
+          }
+          .icon-close{
+            cursor: pointer;
+          }
+        }
+        .banifits-list{
+          .banifits-container{
+            margin-left: auto !important;
+            margin-right: auto !important;
+          }
+        }
+        &::-webkit-scrollbar {
+          width: 5px;
+          height: 5px;
+      }
+      &::-webkit-scrollbar-track {
+          background: transparent;
+          border-radius: 20px;
+      }
+      &::-webkit-scrollbar-thumb {
+          background: $border_color;
+          border-radius: 20px;
+      }
+      &::-webkit-scrollbar-thumb:hover {
+          background: $border_color;
+      }
+      } 
+      .private-contest-share-contener{
+        .private-contest-parent{
+          height: auto;
+          min-height: inherit !important;
+          margin: 0 auto;
+          background-size: cover;
+          border-radius: 10px;
+          .private-contest-bottom-container{
+            bottom: 60px;
+            .join-contest-btn{
+              height: 50px;
+              border: solid 1px rgba($white,0.9);
+              span{
+                line-height: 50px;
+              }
+            }
+          }
+        }
+      }
+      .global-leaderboard-desktop{
+        &.fantasy-ref-l{
+          &.open-predict-leaderboard{
+            &.prediction-part-v{
+              .header-v{
+                max-width: 768px;
+              }
+              &.leaderboard-frm-more{
+              max-width: 768px;
+              border-radius: 10px;
+              min-height: 84vh !important;
+              background-color: transparent !important;
+              .app-header-style{
+                display: block;
+                position: static !important;
+                max-width: 768px;
+                background-color: transparent !important;
+                margin-bottom: 0;
+                padding-bottom: 0;
+                .row-container{
+                  padding: 0;
+                }
+                .section-middle {
+                  .app-header-text {
+                    font-size: $font-size-h5;
+                    color: $black !important;
+                    // font-family: $font-roboto;
+                    font-weight: 800;
+                    text-transform: uppercase;
+                    line-height: 1.1;
+                    width: 240px;
+                    position: relative;
+                    padding: 0 5px;
+                    text-align: left;
+                    &:after {
+                      content: "";
+                      position: absolute;
+                      left: 0;
+                      top: 3px;
+                      width: 239px;
+                      height: 14px;
+                      z-index: 0;
+                      opacity: 0.15;
+                      background: linear-gradient(
+                        270deg,
+                        $app_bg_color 0%,
+                        var(--primary-color) 100%
+                      );
+                    }
+                  }
+                }
+                .section-left,
+                .section-right
+                {
+                  display: none;
+                }
+              }
+              .sports-tab-rules {
+                border-radius: 10px 10px 0 0;
+                .nav{
+                  max-width: 768px;
+                  border-radius: 10px 10px 0 0;
+                }
+
+              }
+              .week-month-container{
+                max-width: 768px;
+              }
+              .table-view{
+                background-color: $white;
+                border-radius: 0 0 10px 10px;
+                margin-bottom: 0;                
+              }
+              .date-l-view{
+                max-width: 768px;
+              }
+            }
+            }
+            .table-view{
+              min-height: calc(100vh - 200px);
+              padding-bottom: 70px;
+            }
+          }
+        } 
+        .roster-footer{
+          position: absolute;
+          transform: none;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          margin-bottom: 0 !important;
+        }
+        &.user-leagues-detail{
+          position: relative;
+          padding: 0 0 90px 0;
+          .app-header-style{
+            display: block;
+            background-color: var(--primary-color) !important;
+            padding: 0 15px;
+            .section-left{
+              display: grid;
+            }
+          }
+          .bottom{
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 20px;
+            margin: 0 auto;
+            border-radius: 50px;
+            max-width: 300px;
+          }
+          .right-fieldview{
+            position: absolute;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            top: 0;
+            bottom: 0;
+            &.show-rfv{
+              background-color:rgba($black,0.7) !important;
+            }
+            .vcaptain-player{
+              line-height: 18px;
+            }
+            .captain-player{
+              line-height: 20px;
+            }
+            .field-view-cross-button-container{
+              max-width: 450px;
+              margin: 0 auto;
+              .brand-logo-sec{
+                max-width: 110px;
+                top: 60px;
+                height: 40px;
+                .brand-logo{
+                  max-width: 100px;
+                }
+              } 
+            }
+            .field-view-container{
+              min-height: 680px;
+              height: 100%;
+              max-width: 450px;
+              margin: 0 auto;   
+                      
+              .player-name{
+                // font-family: $font-roboto;
+                font-weight: normal;
+                font-size: $font-size-xsmall;
+                border-radius:3px 3px 0 0;
+              }
+              .player-postion{
+                // font-family: $font-roboto;
+                font-weight: normal;
+                font-size: $font-size-xsmall;
+                border-radius: 0 0 3px 3px;
+                background-color: rgba($black,0.2);
+              }
+              .powered-by{
+                position: absolute;
+              }
+            }
+          }
+        } 
+      } 
+      .trans-web-container{
+        &.web-container-fixed{
+          background-color: transparent;
+          border-radius: 0;
+          .app-header-style{
+            display: block;
+          }
+          .transaction-list {
+            .trans-body-wrap{
+              .trans-tr-view {
+                .trans-td-view{
+                  .trans-heading{
+                    font-size: $font-base;
+                  }
+                  .trans-timing{
+                    font-size: 12px;
+                  }
+                  &.v-mid {
+                    .color-symbol{
+                      color: $help_text_color;
+                    }
+                  }
+                }
+              }
+            }
+            .trans-header-wrap {              
+              .trans-head {
+                span{
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 10px;
+                  i{
+                    position: relative;
+                    top: 1px;
+                  }
+                  &::after{
+                    display: none;
+                  }
+                }
+              }
+            }
+          }
+          .default-tab {
+            background-color: $white;
+            border-radius: 0 0 10px 10px;
+            ul{
+              max-width: 768px;
+              border-radius: 10px 10px 0 0;
+            }
+          }
+        }
+      }
+      .share-contest-wrapper{
+        &.web-container-fixed{
+          background-color: $white;
+          position: relative;
+          .bottom {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 30px;
+            border-radius: 50px;
+            margin: 0 auto;
+            max-width: 300px;
+          }
+        }
+      }
+      .feedback-c{
+        background-color: transparent !important;
+        border-radius: 0;
+        .app-header-style{
+          display: block;
+        }
+        .list-type{
+          background-color: $white;
+          border-radius: 10px;
+          margin: 0;
+          padding: 24px 30px;
+        }
+      }
+      .right-fieldview{
+        &.show-rfv{
+            &::-webkit-scrollbar {
+              width: 5px;
+              height: 5px;
+          }
+          &::-webkit-scrollbar-track {
+              background: $white;
+          }
+          &::-webkit-scrollbar-thumb {
+              background: $border_color;
+              border-radius: 20px;
+          }
+          &::-webkit-scrollbar-thumb:hover {
+              background: $border_color;
+          }
+        }
+      }
+      .all-prizes-container {
+        &.new-all-prize-wrap{
+          position: relative;
+          .btm-bck-lead{
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 20px;
+            margin: 0 auto;
+            border-radius: 50px;
+            max-width: 300px;
+          }
+        }
+      }
+      .verify-account {
+        &.aadhaar{
+          background-color: transparent;
+          border-radius: 0;
+          margin-bottom: 0;
+          .app-header-style{
+            &.coin-headr{
+              display: block;
+              .section-middle{
+                .app-header-text{
+                  display: block;
+                }
+              }
+            }
+          }
+          .fx-height{
+            height: auto;
+            min-height: 79vh;
+            background-color: $white;
+            border-radius: 10px;
+            .button.button-primary-rounded{
+              &.btn-verify{
+                max-width: 300px;
+              }              
+            }
+          }
+          .verify-account{
+            .verify-wrapper {
+              &.aadhar-block{
+                max-height: inherit;
+                background-color: $white;
+                border-radius: 10px; 
+                padding: 24px;
+                
+                .upload-aadhar{
+                  padding: 15px;
+                }
+                .btm-fixed-action{
+                  margin: 0 auto;
+                  .button.button-primary-rounded{
+                    &.btn-verify{
+                      max-width: 300px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        .verify-wrapper {
+          .btm-btn-verify{
+            margin: 0 auto;
+            max-width: 300px;
+          }
+        }
+      }
+      .chat-container{
+        border-radius: 0;
+        padding-bottom: 0;
+        height: auto;
+        .app-header-style{
+          display: block;
+        }
+        .group-chat {
+          margin: 0;
+          border-radius: 10px;
+          max-height: calc(100vh - 200px);
+          .message-list{
+            padding-bottom: 60px;
+            &::-webkit-scrollbar {
+              width: 5px;
+              height: 5px;
+            }
+            &::-webkit-scrollbar-track {
+                background: transparent;
+                border-radius: 20px;
+            }
+            &::-webkit-scrollbar-thumb {
+                background: $border_color;
+                border-radius: 20px;
+            }
+            &::-webkit-scrollbar-thumb:hover {
+                background: $border_color;
+            }
+          }
+          .footer-container {
+            position: sticky;
+            left: 0;
+            right: 0;
+            max-width: 768px;
+            justify-content: space-between;
+            .form_button{
+              .icon-send{
+                cursor: pointer;
+                &.disable{
+                  cursor: default;
+                }
+              }
+            }
+          }
+        }
+      }  
+      .pay-method-wrap{
+        .payable-amt{
+          border-radius: 10px 10px 0 0;
+        }
+        .payment-section-wrap{
+          background-color: $white;
+          border-radius: 0 0 10px 10px;
+        }
+        .bottom{
+          position: static;
+          margin: 20px auto 0;
+          max-width: 300px;
+          border-radius: 50px;
+        }
+      }    
+      .language-modal{
+        .language-modal-body{
+          min-height: 62vh;
+          &::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        } 
+        &::-webkit-scrollbar-track {
+            background: $white;
+            border-radius: 20px;
+        }
+        &::-webkit-scrollbar-thumb {
+            background: $border_color;
+            border-radius: 20px;
+        }
+        &::-webkit-scrollbar-thumb:hover {
+            background: $border_color;
+        }
+        }
+      }
+      .xcenter-modal{
+          margin: 0 auto;
+          max-width: inherit;
+          .claim-succ-modal{
+            max-width: inherit;
+            .modal-content{
+              max-width: 550px;
+              margin: 0 auto;
+            }
+          }
+      }      
+      .wheelContainer{
+        .wheelSVG{
+          max-width: 450px;
+        }
+      }
+      .skip-confirmation{
+        max-width: 400px;
+      }
+      .powered-by{
+        max-width: 768px;
+      }
+      .coin-coachmark {
+        .v-container{
+          &.wallet-v-container{
+            top: 190px;
+          }
+        }
+      }
+    }
+    .contest-detail-modal {
+      .info-section {
+        .booster-info-fixture{
+          display: none;
+        }
+      }
+    }
+  // }  
+  .banner-modal{
+    &.modal-dialog{
+      max-width: 30%;
+    }
+  }
+  .particles {
+    width: 100% !important;
+    max-width: inherit !important;
+    .modal-content{
+      width: 80%;
+      max-width: 320px;
+      margin: 0 auto;
+    }
+    
+  }
+  .sec-ing-htp{
+    &.xp-module-backdrop{
+      margin: 0 auto;
+      background-color: transparent;
+      .modal-content{
+        height: auto;
+        min-height: 50vh;
+        .xp-htp-view{
+          border-radius: 10px;
+          .sec-ing-header{
+            border-radius: 10px 10px 0 0;
+          }
+        }
+      }
+    }
+  }
+  .slide-pane__overlay {
+    max-width: inherit;
+    .slide-pane_from_bottom {
+      max-width: 550px;
+      margin: 0 auto;
+      border-radius: 10px;
+      left: 0;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      bottom: auto;
+      min-height: 284px;
+      .filter-body {
+        &.self-exc-limit-wrap {
+          max-height: 284px;
+          .header-text {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            text-shadow: none;
+            border-radius: 10px 10px 0 0;
+          }
+          ul {
+            max-height: 230px;
+            border-radius: 0 0 10px 10px;
+            &::-webkit-scrollbar {
+              width: 5px;
+              height: 5px;
+            }
+            &::-webkit-scrollbar-track {
+              background: $white;
+              border-radius: 20px;
+            }
+            &::-webkit-scrollbar-thumb {
+              background: $border_color;
+              border-radius: 20px;
+            }
+            &::-webkit-scrollbar-thumb:hover {
+              background: $white;
+            }
+          }
+        }
+      }
+    }
+  }
+  .custom-bg-modal-dialog{
+    .custom-bg-modal{
+      &.sw-modal {
+        &.nw-hcmodal{
+          max-width: 400px;
+        }
+      }
+    }
+  }
+
+  .modal-dialog{
+    &.contest-detail-modal{
+      max-height: 728px;
+      max-width: 460px;
+      border-radius: 49px;
+      margin: 4rem auto;
+      .modal-content{
+        max-height: 728px;
+        border-radius: 49px;
+        .modal-header{
+          border-radius: 49px 49px 0 0;
+        }
+        .modal-body {
+          border-radius:0 0 49px 49px;
+          background-color: $white;
+          .tab-content{
+            max-height: 530px;
+            .entries-section {
+              .user-table-container{
+                height: auto;
+                max-height: calc(100vh - 240px);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .modal-full-screen {
+     .leaderboard-modal{
+      margin: 0 auto;
+      max-width: inherit;
+      .modal-content{
+        max-width: 550px;
+      }
+    }
+    &.quiz-question  {
+      &.particles{
+        background-color: rgba($gray-900,0.9);
+        .modal-content{
+          max-width: 450px;
+        }
+      }
+    }
+  }
+  .xcenter-modal{
+    margin: 0 auto;
+    max-width: inherit;
+    left: 0;
+    right: 0;
+    .modal-content{
+      max-width: 550px;
+      margin: 0 auto;
+    }
+  }
+  .wheelContainer{
+    .wheelText{
+      tspan {
+        font-size: 1.5rem;
+      }
+    }
+  }
+  .gps {
+    background-repeat: repeat;
+    .modal-dialog {
+      margin: 0 auto;
+      bottom: auto;
+      top: 50%;
+      left: 0;
+      right: 0;
+      transform: translateY(-50%);
+      .modal-content{
+        border-radius: 16.5px;
+      }
+    }
+  }
+
+  .wallet-coins-coachmark {
+    height: auto;
+    max-height: inherit;
+    &.animate-v{
+      .modal-content {
+        margin: 0 auto;
+        max-height: inherit;
+        max-width: 710px;
+        overflow: visible !important;
+      }
+    }
+  }
+  .private-contest-parent {
+    @include media-breakpoint-up(md) {
+      height: auto;
+      min-height: 500px !important;
+      .tab-group {
+        margin: 0;
+      }
+      .tab-parent-container {
+        margin: 0 auto;
+        overflow: visible;
+        .create-contest-info {
+          padding: 0;
+          margin: 50px 0 0;
+        }
+        .tab-container {
+          height: auto;
+          padding-top: 40px;
+          padding-bottom: 30px;
+        }
+      }
+      .verification-block {
+        margin-top: 70px;
+      }
+      .create-contest-btn, .join-contest-btn {
+        position: unset;
+        max-width: 300px;
+        margin: 0 auto 40px;
+        border-radius: 40px;
+      }
+      .join-contest-btn {
+        margin: 0 auto;
+      }
+    }
+  }
+  .confirmation-modal{
+    &.confirmation-modal-contestlist{
+      &.header-circular-modal{
+        max-width: 450px;
+        .modal-content{
+          .modal-header{
+            .close{
+              background: transparent;
+              color: $white;
+              right: -33px;
+              top: -28px;
+              font-size: 31px;
+              // font-family: $font-roboto;
+            }
+          }
+        }
+      }
+    }
+  }
+  .custom-bg-modal-dialog{
+    &.modal {
+      .custom-bg-modal{
+        &.header-circular-modal{
+          &.modal-dialog{
+            max-width: inherit;
+            .modal-content{
+              max-width: 400px;
+              margin: 0 auto;
+              position: relative;
+              .close-header{
+                top: 0;
+                right: -30px;
+                left: auto;
+                position: absolute;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.rf-leaderboard-large{
+  .desktop-specific{
+  .Ftp-web-container{
+    background: transparent;
+    border-radius: 0;
+    padding: 0;
+  .referal-part-v{
+    &.referal-leaderboard {
+      &.referal-leaderboard{
+        padding-top: 0 !important;
+        max-width: 768px;
+        min-height: inherit !important;
+        background: transparent !important;
+        .app-header-style{
+          display: block;
+          .section-middle{
+            position: relative;            
+            .section-middle{
+              font-size: $font-size-h5;
+              // font-family: $font-roboto;
+              font-weight: 800;
+              text-transform: uppercase;
+              line-height: 1.1;
+              width: 240px;
+              position: relative;
+              padding: 0 5px;
+              text-align: left;
+              .team-home-rf-leaderboard{
+                color: $black;
+                font-size: $font-size-h5;
+                // font-family: $font-roboto;
+                font-weight: 800;
+              }
+              &:after {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 3px;
+                width: 239px;
+                height: 14px;
+                z-index: 0;
+                opacity: 0.15;
+                background: linear-gradient(
+                  270deg,
+                  $app_bg_color 0%,
+                  var(--primary-color) 100%
+                );
+              }
+            }
+          }
+        }
+        .fixed-ch-view-prizes{
+          position: static;
+          max-width: 768px;
+          border-radius: 10px 10px 0 0;
+        }
+        .table-view{
+          background-color: $white;
+          border-radius: 0 0 10px 10px;
+          .top-three-users{
+            height: 180px;
+          }
+        }            
+      }
+    }
+  }
+  .prize-footer{
+    position: static;
+    margin: 0 auto;
+    transform: none;
+    padding: 15px 0 0 0;
+    .team-preview{
+      max-width: 300px;
+      height: 50px;
+      border-radius: 50px;
+    }
+  }
+  }
+  }
+}
+.login-screen {
+  .desktop-wrap {
+    @include media-breakpoint-up(md) {
+      &.desktop-specific {
+        .Site-content{
+          flex-direction: row-reverse;
+        }
+        .desktop-container{
+          display: flex;
+          align-items: center;
+        }
+        .web-container {
+          max-width: 550px;
+          min-height: 44vh;
+          position: relative;
+          .signup-form {
+            margin-top: 40px;
+            .phone-number-style {
+              .form-group{
+                margin-top: 60px;
+              }
+            }
+            .btn-primary{
+              &.btn{
+                margin-bottom: 30px;
+              }
+            }
+          }
+          .language-btm-fixed{
+            position: absolute;
+            transform: none;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            margin: 0 auto;
+          }
+          .socail-region {
+            .align-items-baseline {
+              max-width: 326px;
+              margin: 0 auto;
+            }
+          }
+          &.verify-otp{
+            max-width: 550px;
+            min-height: 44vh;
+            position: relative;
+            .verification-block{
+              padding-bottom: 40px;
+            }
+            .fixed-ht {
+              margin-bottom: 60px;
+            }
+          }
+          &.registration-web-container{
+            min-height: 44vh;
+            .verification-block{
+              padding-bottom: 50px;
+            }
+            .vertical-center-section{
+              margin: 20px auto;
+            }
+            .referral-page {
+              .referral-banner{
+                margin: 0px auto 20px;
+              }
+            }
+          }
+        }
+        .edit-input-modal {
+          .modal-header{
+            padding-top: 0;
+          }
+          &.edit-input-modal-lg{
+            .modal-body{
+              min-height: 250px;
+            }
+            .modal-content{
+              @media (min-width: 1200px){
+                min-height: 55vh;
+              }
+            }
+          }
+        }
+      }
+    }
+  }  
+}
+// css for hide header for desktop in static pages
+.remove-mobile-header {
+  .desktop-wrap {
+    @include media-breakpoint-up(md) {
+      &.desktop-specific {
+        .static-page {
+          .app-header-style {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+.loading-component {
+  width: 300px;
+  height: 200px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $white;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  .btn {
+    width: 100px;
+    border-radius: 100px;
+    margin-top: 20px;
+  }
+  &.load {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    background: url("../img/spiner.svg") no-repeat center;
+    background-size: 30px;
+    box-shadow: none;
+    opacity: .4;
+  }
+}
+
+.contest-detail-modal-new{
+  .dfs-tab-content-bd{
+    @include desktop-styles {
+      .tab-content{
+        .info-section,
+          .winning-section,
+          .entries-section {
+              padding-bottom: 170px;
+          }
+        }
+    }
+  }  
+  @include desktop-styles {
+    .modal-content{
+      max-height: 90vh !important;
+      border-radius: 15px;
+    }
+      .modal-body {
+        max-height: calc(100vh - 18rem) !important;
+        // height: calc(100vh - 18rem) !important;
+        height: calc(100vh - 36rem) !important;
+        border-radius: 0 0 20px 20px;
+    }
+    .modal-body > div {
+      height: calc(100vh - 20rem) !important;
+    }
+    .tab-content {
+      height: 100% !important;
+      border-radius: 0 0 20px 20px;
+    }
+  }
+}
+
+
+
+.my-contest-list-new-wrapper{
+  .contest-list-responsive.is_responsive .contest-list-header .contest-heading h3 i {
+    top: 40% !important;
+    right: 16px !important;
+}
+  .no-data-container{
+    padding-top: 29% !important;
+  }
+}
+.my-team-root-new{
+  position: relative;
+  min-height: auto !important;
+  .no-data-container{
+    padding-top: 10%;
+    @media (max-width:$window_width){
+      padding-top: 32% !important;
+    }
+  }
+}
+
+.gametp-banr-slider-sports .slick-slide {
+  float: right!important;
+}
+
+.MG-roster-wrap-without{
+  .match-timing {
+    top: 20px !important;
+  }
+}
+
+.table-rosters-top-space{
+  margin-top: 290px !important;
+}
+.contest-detail-modal{
+  .modal-body{
+    .conlisting-detail-tab{
+      .nav.nav-tabs{
+        background-color: rgba($white,0.9);
+        box-shadow: 0px -1px 0px rgba(229, 229, 229, 1) inset, 0px 7px 7px rgba(0, 0, 0, 0.05);
+        padding: 0 15px;
+        li{
+          width: auto !important;
+          a{
+            position: relative;
+            font-size: 14px !important;
+            color: $light_color_gray;
+            text-transform: none;
+            background: transparent;
+            letter-spacing: normal;
+            &::before{
+              display: block;
+              content: "";
+              position: absolute;
+              bottom: 0;
+              height: 2px;
+              width: 100%;
+              background: var(--primary-color);
+              left: 0;
+              opacity: 0;
+            }
+          }
+          &.active{
+            a{
+              &::before{
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }  
+      .max-current-sec{
+        padding: 4px;
+        background-color: $app_bg_color;
+        box-shadow: none;
+        display: flex;
+        justify-content: space-between;
+        border-radius: 8px;
+        height: 42px;
+        margin-top: 20px;
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        @media (max-width:$window_width){
+          height: 34px;
+        }
+            
+        &::before{
+          display: none;
+        }
+        .switch-container{
+          width: 100%;
+          margin: 0;    
+          .switch{
+            width: 100%;
+            margin: 0;
+            top: 0;
+            height: auto;
+            .switch-selection{
+              width: 50%;
+              border-radius: 5px !important;
+              display: none;
+            }
+            .switch-input:checked {
+              + .switch-label{
+                background: $white;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+                border-radius: 4px;
+                color: var(--primary-color);
+              }
+            }
+          }   
+          .switch-label{
+            margin: 0;
+            padding: 5px 10px;
+            font-size: 16px;
+            border: solid 1px transparent;
+            height: 34px;
+            font-family: $font-trim-semibold;
+            font-weight: 600;
+            color: $light_color_gray;
+            @media (max-width:$window_width){
+              font-size: 13px;
+              height: 26px;
+              padding: 3px 5px;
+            }
+          }
+        }
+      }  
+    }
+  }
+  .con-detail{
+    display: none;
+  }
+}
+
+.share-contest-wrap-main{
+   @include desktop-styles {
+    .content-dtmain {
+      min-height: 560px;
+        margin-top: 60px;
+        position: relative;
+      .bottom{
+        position: absolute;
+        max-width: 350px;
+        border-radius: 10px;
+        bottom: 40px;
+        margin: 0 auto;
+        left: 0;
+        right: 0;
+      }
+    }
+   }
+}
+.previous-team-button {
+  @include desktop-styles {
+    margin: 0;
+    padding: 4px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+  }
+  padding: 8px 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px rgba(215, 203, 248, 1), 0 2px 8px 0 rgba(0, 0, 0, 0.06);
+  margin: 10px 15px 0px 15px;
+  background: linear-gradient( 90deg , rgba(241, 225, 246, 1) 0%, rgba(235, 243, 250, 1) 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: $primary_color;
+  text-transform: none;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.previous-team-image{
+  width: 40px;
+}
+.previous-team-arrow{
+  width: 18px;
+}
